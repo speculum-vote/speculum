@@ -1,0 +1,31 @@
+{
+ "date": "2026-11-29",
+ "first": false,
+ "more": 0,
+ "roll_calls": 0,
+ "since": "2026-11-28",
+ "stories": [
+  {
+   "date": null,
+   "dek": "Largest increases in total receipts since the previous edition.",
+   "facts": [
+    "Ed Case (D-HI): +$41,093, through 2026-11-23"
+   ],
+   "headline": "1 member filed new campaign finance reports",
+   "id": "2026-11-29-01",
+   "kind": "Campaign filings",
+   "member_names": [],
+   "members": [
+    "C001055"
+   ],
+   "score": 8,
+   "sources": [
+    {
+     "label": "FEC candidate totals",
+     "url": "https://www.fec.gov/data/"
+    }
+   ],
+   "status": "draft"
+  }
+ ]
+}
