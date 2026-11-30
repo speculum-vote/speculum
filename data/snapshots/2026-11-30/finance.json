@@ -100122,53 +100122,53 @@
  },
  "L000599": {
   "candidate_id": "H2NY17162",
-  "cash_on_hand": 1959524.06,
+  "cash_on_hand": 477235.84,
   "committee_id": "C00815415",
   "committee_name": "LAWLER FOR CONGRESS, INC.",
-  "coverage_end": "2026-10-14",
+  "coverage_end": "2026-11-23",
   "cycle": 2026,
   "cycle_label": "2025–2026 cycle",
-  "disbursements": 8527471.61,
-  "large": 3438775.6,
-  "last_report": "PRE-GENERAL",
-  "pac": 2488284.73,
+  "disbursements": 10838114.11,
+  "large": 3897099.93,
+  "last_report": "POST-GENERAL",
+  "pac": 2717669.1,
   "party": 10270.0,
-  "receipts": 10317627.15,
+  "receipts": 11145981.43,
   "self": 0.0,
-  "small": 532797.5,
+  "small": 566045.94,
   "top_committees": [
    {
-    "amount": 1390000.0,
+    "amount": 1988000.0,
     "committee_id": "C00817379",
-    "count": 22,
+    "count": 27,
     "entity_type": "PAC",
     "name": "Lawler Victory Fund"
    },
    {
-    "amount": 776927.3099999999,
+    "amount": 834042.66,
     "committee_id": "C00858373",
-    "count": 11,
+    "count": 13,
     "entity_type": "PAC",
-    "name": "Grow The Majority"
+    "name": "Grow the Majority"
    },
    {
-    "amount": 329292.94,
-    "committee_id": "C00895821",
-    "count": 9,
-    "entity_type": "PAC",
-    "name": "Defend Our Majority"
-   },
-   {
-    "amount": 314969.99,
+    "amount": 334355.08,
     "committee_id": "C00859058",
-    "count": 6,
+    "count": 7,
     "entity_type": "PAC",
     "name": "Emmer Majority Builders"
    },
    {
-    "amount": 19724.92,
+    "amount": 312483.27,
+    "committee_id": "C00895821",
+    "count": 8,
+    "entity_type": "PAC",
+    "name": "Defend Our Majority"
+   },
+   {
+    "amount": 44768.21,
     "committee_id": "C00823864",
-    "count": 1,
+    "count": 2,
     "entity_type": "PAC",
     "name": "Lalota Victory Fund"
    },
@@ -100177,7 +100177,7 @@
     "committee_id": "C00890061",
     "count": 1,
     "entity_type": "PAC",
-    "name": "New Yorkers For Common Sense"
+    "name": "New Yorkers for Common Sense"
    }
   ]
  },
