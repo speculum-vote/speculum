@@ -428,32 +428,6 @@
     "title": null
    }
   ],
-  "A000383": [
-   {
-    "code": "SSHR",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions",
-    "rank": 12,
-    "title": null
-   },
-   {
-    "code": "SSHR11",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-    "rank": 7,
-    "title": null
-   },
-   {
-    "code": "SSHR12",
-    "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "rank": 9,
-    "title": null
-   },
-   {
-    "code": "SLIA",
-    "name": "Senate Committee on Indian Affairs",
-    "rank": 6,
-    "title": null
-   }
-  ],
   "B000490": [
    {
     "code": "HSAP",
@@ -2640,6 +2614,12 @@
     "title": null
    },
    {
+    "code": "HSFA07",
+    "name": "House Committee on Foreign Affairs: Western Hemisphere",
+    "rank": 7,
+    "title": null
+   },
+   {
     "code": "HSGO33",
     "name": "House Committee on Oversight and Government Reform: Federal Law Enforcement",
     "rank": 3,
@@ -2799,6 +2779,14 @@
     "code": "HSPW13",
     "name": "House Committee on Transportation and Infrastructure: Economic Development, Public Buildings, and Emergency Management",
     "rank": 4,
+    "title": null
+   }
+  ],
+  "B001328": [
+   {
+    "code": "HSBA",
+    "name": "House Committee on Financial Services",
+    "rank": 24,
     "title": null
    }
   ],
@@ -3036,13 +3024,13 @@
    {
     "code": "SSAP22",
     "name": "Senate Committee on Appropriations: Energy and Water Development",
-    "rank": 9,
+    "rank": 10,
     "title": "Ex Officio"
    },
    {
     "code": "SSAP23",
     "name": "Senate Committee on Appropriations: Financial Services and General Government",
-    "rank": 5,
+    "rank": 6,
     "title": "Ex Officio"
    },
    {
@@ -3060,7 +3048,7 @@
    {
     "code": "SSAP18",
     "name": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
-    "rank": 9,
+    "rank": 10,
     "title": "Ex Officio"
    },
    {
@@ -3226,13 +3214,13 @@
    {
     "code": "SSEV09",
     "name": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
-    "rank": 5,
+    "rank": 6,
     "title": "Ex Officio"
    },
    {
     "code": "SSEV10",
     "name": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
-    "rank": 8,
+    "rank": 9,
     "title": "Ex Officio"
    },
    {
@@ -3244,7 +3232,7 @@
    {
     "code": "SSEV08",
     "name": "Senate Committee on Environment and Public Works: Transportation and Infrastructure",
-    "rank": 8,
+    "rank": 9,
     "title": "Ex Officio"
    },
    {
@@ -3726,13 +3714,13 @@
    {
     "code": "SSHR11",
     "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-    "rank": 8,
+    "rank": 7,
     "title": "Ex Officio"
    },
    {
     "code": "SSHR12",
     "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-    "rank": 10,
+    "rank": 9,
     "title": "Ex Officio"
    },
    {
@@ -6022,7 +6010,7 @@
    {
     "code": "HSFA17",
     "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
-    "rank": 4,
+    "rank": 3,
     "title": null
    }
   ],
@@ -8708,9 +8696,21 @@
     "title": null
    },
    {
+    "code": "HSVR03",
+    "name": "House Committee on Veterans' Affairs: Health",
+    "rank": 5,
+    "title": null
+   },
+   {
     "code": "HSAS02",
     "name": "House Committee on Armed Services: Military Personnel",
     "rank": 6,
+    "title": null
+   },
+   {
+    "code": "HSVR11",
+    "name": "House Committee on Veterans' Affairs: Technology Modernization",
+    "rank": 2,
     "title": null
    }
   ],
@@ -8807,6 +8807,110 @@
     "code": "HSFA",
     "name": "House Committee on Foreign Affairs",
     "rank": 28,
+    "title": null
+   }
+  ],
+  "G000608": [
+   {
+    "code": "SSAP",
+    "name": "Senate Committee on Appropriations",
+    "rank": 15,
+    "title": null
+   },
+   {
+    "code": "SSAP16",
+    "name": "Senate Committee on Appropriations: Commerce, Justice, Science, and Related Agencies",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP22",
+    "name": "Senate Committee on Appropriations: Energy and Water Development",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP23",
+    "name": "Senate Committee on Appropriations: Financial Services and General Government",
+    "rank": 5,
+    "title": null
+   },
+   {
+    "code": "SSAP18",
+    "name": "Senate Committee on Appropriations: Departments of Labor, Health and Human Services, and Education, and Related Agencies",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP19",
+    "name": "Senate Committee on Appropriations: Military Construction, Veterans Affairs, and Related Agencies",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSAP24",
+    "name": "Senate Committee on Appropriations: Transportation, Housing and Urban Development, and Related Agencies",
+    "rank": 9,
+    "title": null
+   },
+   {
+    "code": "SSEV",
+    "name": "Senate Committee on Environment and Public Works",
+    "rank": 10,
+    "title": null
+   },
+   {
+    "code": "SSEV09",
+    "name": "Senate Committee on Environment and Public Works: Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
+    "rank": 5,
+    "title": null
+   },
+   {
+    "code": "SSEV10",
+    "name": "Senate Committee on Environment and Public Works: Clean Air, Climate, and Nuclear Innovation and Safety",
+    "rank": 8,
+    "title": null
+   },
+   {
+    "code": "SSEV08",
+    "name": "Senate Committee on Environment and Public Works: Transportation and Infrastructure",
+    "rank": 8,
+    "title": null
+   },
+   {
+    "code": "SSBU",
+    "name": "Senate Committee on the Budget",
+    "rank": 11,
+    "title": null
+   },
+   {
+    "code": "SSJU",
+    "name": "Senate Committee on the Judiciary",
+    "rank": 12,
+    "title": null
+   },
+   {
+    "code": "SSJU22",
+    "name": "Senate Committee on the Judiciary: Crime and Counterterrorism",
+    "rank": 6,
+    "title": null
+   },
+   {
+    "code": "SSJU25",
+    "name": "Senate Committee on the Judiciary: Federal Courts, Oversight, Agency Action, and Federal Rights",
+    "rank": 6,
+    "title": null
+   },
+   {
+    "code": "SSJU04",
+    "name": "Senate Committee on the Judiciary: Border Security and Immigration",
+    "rank": 7,
+    "title": null
+   },
+   {
+    "code": "SSJU28",
+    "name": "Senate Committee on the Judiciary: Privacy, Technology, and the Law",
+    "rank": 6,
     "title": null
    }
   ],
@@ -10948,7 +11052,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 3,
+    "rank": 4,
     "title": null
    },
    {
@@ -11026,6 +11130,12 @@
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
     "rank": 5,
     "title": null
+   },
+   {
+    "code": "HSFA17",
+    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "rank": 1,
+    "title": "Ranking Member"
    }
   ],
   "J000310": [
@@ -11378,7 +11488,7 @@
    {
     "code": "HSFA13",
     "name": "House Committee on Foreign Affairs: Middle East and North Africa",
-    "rank": 2,
+    "rank": 5,
     "title": null
    }
   ],
@@ -15354,8 +15464,8 @@
     "title": null
    },
    {
-    "code": "HSFA17",
-    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "code": "HSFA13",
+    "name": "House Committee on Foreign Affairs: Middle East and North Africa",
     "rank": 1,
     "title": "Ranking Member"
    },
@@ -17804,6 +17914,12 @@
     "name": "House Committee on Appropriations: Financial Services and General Government",
     "rank": 2,
     "title": null
+   },
+   {
+    "code": "HSFA16",
+    "name": "House Committee on Foreign Affairs: Africa",
+    "rank": 5,
+    "title": null
    }
   ],
   "P000608": [
@@ -19498,8 +19614,8 @@
    {
     "code": "HSFA13",
     "name": "House Committee on Foreign Affairs: Middle East and North Africa",
-    "rank": 1,
-    "title": "Ranking Member"
+    "rank": 2,
+    "title": null
    }
   ],
   "S000510": [
@@ -20176,9 +20292,9 @@
     "title": null
    },
    {
-    "code": "HSFA17",
-    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
-    "rank": 3,
+    "code": "HSFA13",
+    "name": "House Committee on Foreign Affairs: Middle East and North Africa",
+    "rank": 6,
     "title": null
    }
   ],
@@ -20764,7 +20880,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 4,
+    "rank": 2,
     "title": null
    }
   ],
@@ -22012,7 +22128,7 @@
    {
     "code": "HSFA07",
     "name": "House Committee on Foreign Affairs: Western Hemisphere",
-    "rank": 2,
+    "rank": 3,
     "title": null
    },
    {
@@ -23427,6 +23543,12 @@
     "code": "HSAP10",
     "name": "House Committee on Appropriations: Energy and Water Development and Related Agencies",
     "rank": 3,
+    "title": null
+   },
+   {
+    "code": "HSFA17",
+    "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+    "rank": 4,
     "title": null
    },
    {

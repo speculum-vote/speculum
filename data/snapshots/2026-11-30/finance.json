@@ -75555,371 +75555,371 @@
   ]
  },
  "H001082": {
-  "candidate_id": "H8OK01157",
-  "cash_on_hand": 0.0,
-  "committee_id": "C00636092",
-  "committee_name": "HERN FOR CONGRESS",
-  "coverage_end": "2026-09-30",
+  "candidate_id": "S6OK04247",
+  "cash_on_hand": 2811986.68,
+  "committee_id": "C00943142",
+  "committee_name": "HERN FOR SENATE",
+  "coverage_end": "2026-10-14",
   "cycle": 2026,
-  "cycle_label": "2025–2026 cycle",
-  "disbursements": 3661378.27,
-  "large": 490008.09,
-  "last_report": "OCTOBER QUARTERLY",
-  "pac": 1156658.96,
-  "party": 0.0,
-  "receipts": 2512712.29,
-  "self": 0.0,
-  "small": 24451.95,
+  "cycle_label": "2021–2026 cycle",
+  "disbursements": 8050246.59,
+  "large": 1268662.21,
+  "last_report": "PRE-GENERAL",
+  "pac": 1027600.0,
+  "party": 62000.0,
+  "receipts": 10862233.27,
+  "self": 5050000.0,
+  "small": 232825.6,
   "top_committees": [
    {
-    "amount": 504734.84,
-    "committee_id": "C00831123",
-    "count": 5,
-    "entity_type": "COM",
-    "name": "House Conservative Victory Fund"
+    "amount": 5050000.0,
+    "committee_id": null,
+    "count": 2,
+    "entity_type": "CAN",
+    "name": "Hern, Kevin"
    },
    {
-    "amount": 308304.42,
+    "amount": 2394860.34,
+    "committee_id": "C00636092",
+    "count": 3,
+    "entity_type": "COM",
+    "name": "Hern for Congress, Kevin"
+   },
+   {
+    "amount": 654996.54,
     "committee_id": "C00736975",
-    "count": 6,
+    "count": 7,
     "entity_type": "COM",
     "name": "Hern Victory Fund"
    },
    {
-    "amount": 28543.75,
+    "amount": 77149.85,
     "committee_id": null,
-    "count": 7,
+    "count": 6,
     "entity_type": "ORG",
     "name": "Firstar Bank"
    },
    {
-    "amount": 10000.0,
-    "committee_id": "C00689208",
+    "amount": 73859.0,
+    "committee_id": "C00831123",
+    "count": 2,
+    "entity_type": "COM",
+    "name": "House Conservative Victory Fund"
+   },
+   {
+    "amount": 62000.0,
+    "committee_id": "C00027466",
     "count": 1,
-    "entity_type": "PAC",
-    "name": "Rvfpac"
+    "entity_type": "PTY",
+    "name": "NRSC"
+   },
+   {
+    "amount": 20163.13,
+    "committee_id": "C00897918",
+    "count": 3,
+    "entity_type": "COM",
+    "name": "One Team Senate Majority"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00563726",
-    "count": 1,
-    "entity_type": "PAC",
-    "name": "Mr. Southern Missourian In The House Pac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00894717",
+    "committee_id": "C00030718",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Anti-Woke Fund"
+    "name": "National Association of Realtors Political Action Committee"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00012245",
+    "committee_id": "C00817338",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Ubs Americas Pac"
+    "name": "MVL PAC"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00312785",
+    "committee_id": "C00686709",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Swisher International Inc Pac Fund"
+    "name": "Kratos Defense & Security Solutions, Inc. PAC (Kratos PAC)"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00170258",
+    "committee_id": "C00495887",
     "count": 2,
     "entity_type": "PAC",
-    "name": "National Association Of Mutual Insurance Companies Pac"
+    "name": "Tomorrow Is Meaningful PAC"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00171843",
+    "committee_id": "C00296640",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Liberty Mutual Insurance Company - Pac"
+    "name": "Republican Majority Fund"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00084491",
+    "committee_id": "C00409003",
     "count": 2,
     "entity_type": "PAC",
-    "name": "International Franchise Association Pac"
+    "name": "Heartland Values PAC"
    },
    {
     "amount": 10000.0,
-    "committee_id": "C00022343",
+    "committee_id": "C00390674",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Freedom Fund"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00039578",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Council of Insurance Agents & Brokers"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00442368",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Common Values PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00832501",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Excellence PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00821058",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Alabama First PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00719971",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Senate Eagle PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00448696",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Senate Conservatives Fund"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00236489",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Koch Industries, Inc. Political Action Committee"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00896688",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Jobs Opportunity Now PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00342766",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "HF Sinclair Political Action Committee (Dino PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00148031",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Caterpillar Inc. Political Action Committee (Catpac)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00834507",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Building Up Democracy's Dream"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00863373",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Best at Bringing Entrepreneurial Results Never Imagined Or Envisioned PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00764761",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Start Rising PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00649525",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Restoring Our Nation PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00551853",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Oorah! PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00632323",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Defend Our Conservative Senate PAC (Doc's PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00412098",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Association of Kentucky Fried Chicken Franschisees Political Action Committee"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00413948",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Arkansas for Leadership PAC (Arkpac)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00077321",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Independent Insurance Agents & Brokers Of America, Inc. Political Action Committee (Insurp"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00369751",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Dell Technologies, Inc. Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00477653",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Cox Enterprises Pac (Coxpac) Inc."
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00085316",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Cigna Corp Employee Pac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00066472",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "American Property Casualty Insurance Association Political Action Committee (Insuring Amer"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00001198",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "American Hotel And Lodging Association"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00064766",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Upspac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00215384",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Oneok Inc. Employee Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00144766",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "National Beer Wholesalers Association Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00447284",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Napeo"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00211318",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Deloitte Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00426775",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Charter Communications Inc. Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00109017",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "At&T Inc. Employee Federal Political Action Committee (At&T Employee Federal Pac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00040535",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "American Express Company Political Action Committee (Axppac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00096156",
-    "count": 5,
-    "entity_type": "PAC",
-    "name": "Honeywell International Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00010421",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Associated Builders And Contractors, Inc. Political Action Committee (Abc Pac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00227744",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Ernst & Young Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00093054",
-    "count": 5,
-    "entity_type": "PAC",
-    "name": "Walmart Inc. Pac For Responsible Government"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00303339",
-    "count": 5,
-    "entity_type": "PAC",
-    "name": "National Association Of Real Estate Investment Trusts, Inc. Political Action Committee"
-   },
-   {
-    "amount": 9000.0,
-    "committee_id": "C00376376",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "The Travelers Companies, Inc. Political Action Committee (T-Pac)"
-   },
-   {
-    "amount": 8250.0,
-    "committee_id": "C00104901",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Akin Gump Strauss Hauer & Feld Llp Civic Action Committee (Aka Akin Gump Pac)"
-   },
-   {
-    "amount": 8000.0,
-    "committee_id": "C00364778",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Bank Of America Fed Pac"
+    "name": "AICPA PAC a Multicandidate Political Committee"
    },
    {
     "amount": 7500.0,
-    "committee_id": "C00545194",
+    "committee_id": "C00034272",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Sentry Insurance Company Federal Political Action Committee"
+    "name": "National Chicken Council PAC"
    },
    {
     "amount": 7500.0,
-    "committee_id": "C00083857",
-    "count": 3,
+    "committee_id": "C00028787",
+    "count": 2,
     "entity_type": "PAC",
-    "name": "Occidental Petroleum Corporation Political Action Committee"
+    "name": "National Cattlemen's Beef Association PAC (Ncba-PAC)"
    },
    {
     "amount": 7500.0,
-    "committee_id": "C00158881",
-    "count": 4,
+    "committee_id": "C00100131",
+    "count": 2,
     "entity_type": "PAC",
-    "name": "New York Life Insurance Political Action Committee"
+    "name": "The Goodyear Tire & Rubber Company Good Government Fund (Goodyear Good Government Fund)"
    },
    {
     "amount": 7500.0,
-    "committee_id": "C00110338",
-    "count": 3,
+    "committee_id": "C00513549",
+    "count": 2,
     "entity_type": "PAC",
-    "name": "American Crystal Sugar Company Political Action Committee"
+    "name": "Phillips 66 PAC"
    },
    {
-    "amount": 7500.0,
+    "amount": 6500.0,
     "committee_id": "C00004275",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Bankers Association PAC"
+   },
+   {
+    "amount": 6000.0,
+    "committee_id": "C00006080",
     "count": 3,
     "entity_type": "PAC",
-    "name": "American Bankers Association Pac (Bankpac)"
-   },
-   {
-    "amount": 7500.0,
-    "committee_id": "C00113241",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "National Apartment Association Political Action Committee"
-   },
-   {
-    "amount": 7000.0,
-    "committee_id": "C00100321",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "L3Harris Technologies, Inc. Pac"
-   },
-   {
-    "amount": 7000.0,
-    "committee_id": null,
-    "count": 2,
-    "entity_type": "ORG",
-    "name": "Cherokee Nation"
-   },
-   {
-    "amount": 6800.0,
-    "committee_id": null,
-    "count": 2,
-    "entity_type": "ORG",
-    "name": "The Chickasaw Nation"
-   },
-   {
-    "amount": 6500.0,
-    "committee_id": "C00488262",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Njasap Pac"
-   },
-   {
-    "amount": 6500.0,
-    "committee_id": "C00142711",
-    "count": 6,
-    "entity_type": "PAC",
-    "name": "The Boeing Company Political Action Committee"
-   },
-   {
-    "amount": 6000.0,
-    "committee_id": "C00197095",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Northwestern Mutual Federal Pac"
-   },
-   {
-    "amount": 6000.0,
-    "committee_id": "C00410407",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Edward Jones Pac"
-   },
-   {
-    "amount": 6000.0,
-    "committee_id": "C00126763",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "National Association Of Convenience Stores Political Action Committee"
-   },
-   {
-    "amount": 6000.0,
-    "committee_id": "C00010983",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Johnson & Johnson Political Action Committee"
-   },
-   {
-    "amount": 6000.0,
-    "committee_id": "C00271007",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Humana Inc. Political Action Committee"
+    "name": "American Health Care Association Political Action Committee"
    },
    {
     "amount": 5000.0,
-    "committee_id": "C00147173",
+    "committee_id": "C00120501",
     "count": 1,
     "entity_type": "PAC",
-    "name": "Wine And Spirits Wholesalers Of America, Inc. Political Action Committee"
+    "name": "Wine & Spirits Wholesalers of Tennessee Federal PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00503151",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Upper Hand Fund"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00274431",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Unitedhealth Group Incorporated PAC (United for Health)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00571000",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "True North PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00350744",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "The Goldman Sachs Group, Inc. Political Action Committee"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00353797",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Siemens Corporation PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00368696",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Responsibility and Freedom Work PAC (Rfwpac)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00937508",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Protect America"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00089458",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "National Stone, Sand & Gravel Association Rockpac"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00130773",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "National Multifamily Housing Council"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00023028",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "National Cotton Council of America Committee for the Advancement of Cotton"
    }
   ]
  },
@@ -167860,6 +167860,375 @@
     "count": 1,
     "entity_type": "PAC",
     "name": "In This Together Pac"
+   }
+  ]
+ },
+ "T000493": {
+  "candidate_id": "H6OK01235",
+  "cash_on_hand": 157345.07,
+  "committee_id": "C00943175",
+  "committee_name": "TEDFORD FOR U.S. CONGRESS",
+  "coverage_end": "2026-10-14",
+  "cycle": 2026,
+  "cycle_label": "2025–2026 cycle",
+  "disbursements": 2332928.63,
+  "large": 587357.82,
+  "last_report": "PRE-GENERAL",
+  "pac": 290500.0,
+  "party": 0.0,
+  "receipts": 2490273.7,
+  "self": 1550368.68,
+  "small": 7525.0,
+  "top_committees": [
+   {
+    "amount": 950000.0,
+    "committee_id": null,
+    "count": 4,
+    "entity_type": "CAN",
+    "name": "Tedford, Mark"
+   },
+   {
+    "amount": 40137.5,
+    "committee_id": "C00956565",
+    "count": 1,
+    "entity_type": "COM",
+    "name": "American Leadership Fund"
+   },
+   {
+    "amount": 15000.0,
+    "committee_id": "C00022343",
+    "count": 3,
+    "entity_type": "PAC",
+    "name": "Independent Insurance Agents & Brokers of America, Inc. Political Action Committee (Insurp"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00001636",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Smart TD PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00692715",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Help Elect Republicans Now"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00639229",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Revival PAC"
+   },
+   {
+    "amount": 6000.0,
+    "committee_id": "C00210526",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Fidelity Corporation Political Action Committee"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00513549",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Phillips 66 PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00030718",
+    "count": 1,
+    "entity_type": "COM",
+    "name": "National Association of Realtors Political Action Committee"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00113241",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "National Apartment Assoc PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00040998",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Nadapac (Nat Auto Dealer Assoc)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00236489",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Koch PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00623512",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "In the Arena PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00199711",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Helath Care Service Corp PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00559740",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Gopac Election Fund"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00540146",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "First in Freedom PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00592089",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Electing Majority Making Effective Republicans PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00410407",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Edward Jones PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00039578",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Council of Insurance Agents & Brokers PAC Account"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00404392",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Conservative Opportunity Leadership Fund (Colepac)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00693796",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Buckeye Liberty PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00142711",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Boeing PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00004275",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Bank PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00010421",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Associated Builders & Contractors PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00797670",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "American Israel Public Affairs Committee Political Action Committee"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00749481",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Raptor PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00489906",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Funding Developing Leadership PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00467431",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Eye of the Tiger PAC"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00113811",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "National Electrical Contractors Association Political Action Committee (Necapac)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00144766",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "National Beer Wholesalers Association PAC (Nbwa PAC)"
+   },
+   {
+    "amount": 5000.0,
+    "committee_id": "C00765644",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Big Ideas Create Excellence PAC"
+   },
+   {
+    "amount": 4000.0,
+    "committee_id": "C00416594",
+    "count": 2,
+    "entity_type": "CCM",
+    "name": "Jim Jordan for Congress"
+   },
+   {
+    "amount": 3500.0,
+    "committee_id": "C00806604",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Garverusa PAC"
+   },
+   {
+    "amount": 3500.0,
+    "committee_id": "C00484725",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Depa PAC"
+   },
+   {
+    "amount": 3500.0,
+    "committee_id": null,
+    "count": 1,
+    "entity_type": "ORG",
+    "name": "The Chickasaw Nation"
+   },
+   {
+    "amount": 3500.0,
+    "committee_id": null,
+    "count": 1,
+    "entity_type": "ORG",
+    "name": "Muscogee Creek Nation"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00444430",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Petroleum Alliance PAC"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00126763",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Nacs PAC"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00834747",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Higginbotham Insurance Agency, Inc. Political Action Committee"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00923938",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Gober PAC"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00342766",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Dino PAC"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00551184",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Continental Resources Inc PAC"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00082040",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Chamber of Commerce of the United States of America PAC (US Chamber PAC)"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00066472",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "American Property Casualty Insurance Association"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00010868",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "American Council of Engineering Companies PAC (Acec PAC)"
+   },
+   {
+    "amount": 2500.0,
+    "committee_id": "C00173153",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "American Association of Nurse Anesthesiology"
+   },
+   {
+    "amount": 2000.0,
+    "committee_id": "C00748640",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Turnaround Team PAC"
+   },
+   {
+    "amount": 2000.0,
+    "committee_id": "C00730531",
+    "count": 1,
+    "entity_type": "CCM",
+    "name": "Texans for Ronny Jackson"
+   },
+   {
+    "amount": 2000.0,
+    "committee_id": "C00689208",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Rvfpac"
+   },
+   {
+    "amount": 2000.0,
+    "committee_id": "C00215384",
+    "count": 1,
+    "entity_type": "PAC",
+    "name": "Oneok Employees Political Action Committee"
    }
   ]
  },
