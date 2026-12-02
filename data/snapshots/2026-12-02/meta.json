@@ -1,0 +1,62 @@
+{
+ "calls": 4697,
+ "counts": {
+  "finance": 519,
+  "house": 433,
+  "lobbying_items": 175316,
+  "lobbying_unmatched": 500,
+  "members": 533,
+  "senate": 100,
+  "votes": 1636
+ },
+ "date": "2026-12-02",
+ "day_zero": "2026-11-03",
+ "errors": {},
+ "fec_through": "2026-11-23",
+ "files": {
+  "advocacy.json": {
+   "bytes": 499132,
+   "night": "2026-12-02",
+   "sha256": "2069c7f7f730a38aadcd00a3e19574fe21052eb757bcf6708dc635e7f9c9ae76"
+  },
+  "billinfo.json": {
+   "bytes": 569071,
+   "night": "2026-12-02",
+   "sha256": "f7d15a91d2c70982bb63c2c4b9df389b0d1be6decc3272bd91acfecc9300c712"
+  },
+  "committees.json": {
+   "bytes": 586155,
+   "night": "2026-11-30",
+   "sha256": "ebbaa15ef717d70fc16d0bdf00495678961b9ad6f38c2393e05184c33a1f6e7e"
+  },
+  "finance.json": {
+   "bytes": 4271710,
+   "night": "2026-11-30",
+   "sha256": "0b91e5d8d734bf3e236580dcddc15799e8c70353defb50a6b5f316500bc246cc"
+  },
+  "lobbying.json": {
+   "bytes": 76101235,
+   "night": "2026-12-02",
+   "sha256": "ba38be918e602d338c7e4949eda1c7e303534436d9474278add2132c07334ea2"
+  },
+  "members.json": {
+   "bytes": 261355,
+   "night": "2026-11-30",
+   "sha256": "5c19e8d01fd322a9cccab39567790cd82a19b3fdfaa14ae43e4f6c9a72d30e05"
+  },
+  "spend.json": {
+   "bytes": 41196016,
+   "night": "2026-12-02",
+   "sha256": "3a8c390104ac381330965cb4f644590a08a39f638322263bb9f8c98ef91edaab"
+  },
+  "votes.json.gz": {
+   "bytes": 457843,
+   "night": "2026-12-02",
+   "sha256": "f496694ea52e79a8a49bbb4b62afbc55268bf97acdc633e7de2f303177f47672"
+  }
+ },
+ "finance_partial": null,
+ "note": "",
+ "raw_files": 4697,
+ "votes_through": "2026-12-01"
+}

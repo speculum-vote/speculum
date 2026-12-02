@@ -3185,6 +3185,19 @@
    "title": "To direct the United States Postal Service to designate single, unique ZIP Codes for certain communities, and for other purposes.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3095"
   },
+  "119-HR3100": {
+   "fetched": "2026-12-02",
+   "introduced": "2025-04-30",
+   "latest_action": {
+    "date": "2026-11-30",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Crime and Law Enforcement",
+   "sponsor": "Rep. Fry, Russell [R-SC-7]",
+   "sponsor_bioguide": "F000478",
+   "title": "CHILD Act of 2026",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100"
+  },
   "119-HR3106": {
    "fetched": "2026-11-28",
    "introduced": "2025-04-30",
@@ -3979,7 +3992,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3944"
   },
   "119-HR3978": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2025-06-12",
    "latest_action": {
     "date": "2026-11-10",
@@ -7073,7 +7086,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8469"
   },
   "119-HR8483": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2026-04-23",
    "latest_action": {
     "date": "2026-11-18",
@@ -7892,7 +7905,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9599"
   },
   "119-HR9600": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2026-07-06",
    "latest_action": {
     "date": "2026-11-18",
@@ -7905,7 +7918,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9600"
   },
   "119-HR9612": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2026-07-09",
    "latest_action": {
     "date": "2026-11-10",
@@ -8646,7 +8659,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/161"
   },
   "119-HRES1650": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2026-11-09",
    "latest_action": {
     "date": "2026-11-10",
@@ -8659,7 +8672,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1650"
   },
   "119-HRES1655": {
-   "fetched": "2026-11-25",
+   "fetched": "2026-12-02",
    "introduced": "2026-11-10",
    "latest_action": {
     "date": "2026-11-10",
@@ -11426,6 +11439,19 @@
    "sponsor_bioguide": "M001198",
    "title": "Medicare Advantage Improvement Act of 2026",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4384"
+  },
+  "119-S4394": {
+   "fetched": "2026-12-02",
+   "introduced": "2026-04-27",
+   "latest_action": {
+    "date": "2026-11-30",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Crime and Law Enforcement",
+   "sponsor": "Sen. Cornyn, John [R-TX]",
+   "sponsor_bioguide": "C001056",
+   "title": "Promoting Police Leadership Act",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4394"
   },
   "119-S4395": {
    "fetched": "2026-11-27",
