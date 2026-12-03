@@ -1,1469 +1,32 @@
 {
- "426c8bc9-0c19-4ef4-9c7f-9c8e744e657c": [
+ "db0c54f6-afb8-401c-8ae1-f50f22a13c65": [
   {
-   "uuid": "426c8bc9-0c19-4ef4-9c7f-9c8e744e657c",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-16T11:38:07-04:00",
-   "registrant": "MARCUS G. FAUST, PC",
-   "client": "SOUTHERN NEVADA WATER AUTHORITY",
+   "uuid": "db0c54f6-afb8-401c-8ae1-f50f22a13c65",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-04-19T10:37:49-04:00",
+   "registrant": "THE LAURIN BAKER GROUP, LLC",
+   "client": "INDUSTRIAL FASTENERS INSTITUTE",
    "own": null,
    "income": "30000.00",
    "expenses": null,
    "activities": [
     {
-     "code": "BUD",
-     "description": "●H.R.1 - One Big Beautiful Bill Act - implementation ●Monitored grant opportunities and announcements ●Infrastructure Investment and Jobs Act - Implementation oMonitored Presidential Executive Orders related to projects and programs ●FY2027 Appropriations Process (House and Senate bills): oH.R.6500 - Continuing Appropriations and Extensions Act, 2027 oH.R. 9022 - FY27 Energy and Water Development and Related Agencies Appropriations Bill oH.R. 9171 - FY27 Interior, Environment, and Related Agencies Appropriations Bill",
+     "code": "MAN",
+     "description": "Meetings with House and Senate offices to discuss fastener manufacturing (no specific bills)",
      "contacted": [
       "HOUSE OF REPRESENTATIVES",
       "SENATE"
      ],
      "lobbyists": [
       {
-       "name": "MARCUS FAUST",
+       "name": "LAURIN BAKER",
        "covered_position": null,
        "new": false
       },
       {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "NAT",
-     "description": "●Water and infrastructure issues generally ●H.R.2134/S.1005 - Southern Nevada Economic Development and Conservation Act ●H.R. 9497/S. 4949 - Water Resources Development Act of 2026 (Setion 595 Western rural Water, Senate bill contains EPA provisions for Clean Water programs) ●Water Affordability - Low-Income Household Water Assistance Program oH.R. 4733 - Low-Income Household Water Assistance Program Establishment Act ●Thomas R. Carper Water Resources Development Act of 2024 (Environmental Infrastructure; Las Vegas Wash) - Public Law 118-272 Implementation ●H.R.1871/S.857 - Water Conservation ",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "aab9ad93-fed5-4845-b3b0-56a3a2026c20": [
-  {
-   "uuid": "aab9ad93-fed5-4845-b3b0-56a3a2026c20",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-16T11:32:45-04:00",
-   "registrant": "MARCUS G. FAUST, PC",
-   "client": "LAS VEGAS VALLEY WATER DISTRICT",
-   "own": false,
-   "income": "20000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "NAT",
-     "description": "●S. 4949/H.R. 9497 - Water Resources Development Act of 2026 (Section 595 changes, Senate bill contains EPA provisions for Clean Water programs) ●Water and infrastructure issues generally ●H.R.2134/S.1005 - Southern Nevada Economic Development and Conservation Act ●S.5653 - Bipartisan American Affordability and Jobs Act of 2026 ●H.R.4776 - Standardizing Permitting and Expediting Economic Development Act (SPEED Act) ●H.R. 3898 - Promoting Efficient Review for Modern Infrastructure Today Act (PERMIT Act) ●Implementation Section 595 Rural Western Water program in various WRDA Acts ●Water Affordab",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "BUD",
-     "description": "●Monitored grant opportunities and announcements ●Infrastructure Investment and Jobs Act - Implementation oMonitored Presidential Executive Orders related to projects and programs ●FY2027 Appropriations Process (House and Senate bils): oH.R.6500 - Continuing Appropriations and Extensions Act, 2027 o H.R. 9022 - FY27 Energy and Water Development and Related Agencies Appropriations Bill oH.R. 9171 - FY27 Interior, Environment, and Related Agencies Appropriations Bill",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "6ad2945b-478f-483a-892b-e30303ab582a": [
-  {
-   "uuid": "6ad2945b-478f-483a-892b-e30303ab582a",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-16T11:39:39-04:00",
-   "registrant": "MARCUS G. FAUST, PC",
-   "client": "TRUCKEE MEADOWS WATER AUTHORITY",
-   "own": null,
-   "income": "30000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "BUD",
-     "description": "●Monitored grant opportunities and announcements ●Infrastructure Investment and Jobs Act - Implementation oMonitored Presidential Executive Orders related to projects and programs ●FY2027 Appropriations Process (House and Senate bills): oH.R.6500 - Continuing Appropriations and Extensions Act, 2027 oH.R. 9022 - FY27 Energy and Water Development and Related Agencies Appropriations Bill oH.R. 9171 - FY27 Interior, Environment, and Related Agencies Appropriations Bill",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "NAT",
-     "description": "●Water, drought resiliency, and infrastructure issues generally ●S. 462 - Truckee Meadows Public Lands Management Act ●S. 4949 - Water Resources Development Act of 2026 (Senate bill contains EPA provisions for Clean Water programs) ●Implementation of the Infrastructure Investment and Jobs Act - Western Water infrastructure - water reuse, recycling, aquifer recharge, drought resilience ●Water affordability issues oH.R. 4733 - Low-Income Household Water Assistance Program Establishment Act ●H.R. 1267 - Water Systems PFAS Liability Protection Act ●S.5653 - Bipartisan American Affordability and Jo",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "HOM",
-     "description": "H.R. 4669, Fixing Emergency Management for Americans Act of 2025 (FEMA Act of 2025)",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "e97d8f46-e84d-4d84-94da-4b40b215b2a3": [
-  {
-   "uuid": "e97d8f46-e84d-4d84-94da-4b40b215b2a3",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-16T11:19:40-04:00",
-   "registrant": "MARCUS G. FAUST, PC",
-   "client": "DOUGLAS COUNTY NEVADA",
-   "own": false,
-   "income": "20000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "HOM",
-     "description": "●Stormwater management, flood mapping review, rules and regulations, and emergency response. ●H.R. 4669 - Fixing Emergency Management for Americans Act of 2025 (FEMA Act of 2025) Act ●H.R.1105 - Disaster Resiliency and Coverage Act of 2025",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "NAT",
-     "description": "●Public lands bills generally - Douglas County legislation ●Nominations for Cabinet-level positions, including hearings and confirmations by the U.S. Senate ●S. 4949 - Water Resources Development Act of 2026 (Senate bill contains EPA provisions for Clean Water programs) ●H.R. 7255/S. 3695 - Santini Burton Modernization Act of 2026 ●Federal Land issues and management: wildfire and land-use management ●Implementation - Lake Tahoe Restoration Reauthorization Act (P.L. 118-94) ●H.R.2317 - Northern Nevada Economic Development and Conservation Act of 2025 ●S. 4200 - Douglas County Economic Developme",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "BUD",
-     "description": "●H.R.1 - One Big Beautiful Bill Act - implementation ●Monitored grant opportunities and announcements ●Infrastructure Investment and Jobs Act - Implementation oMonitored Presidential Executive Orders related to projects and programs ●Inflation Reduction Act of 2022 - Implementation oMonitored Presidential Executive Orders related to projects and programs ●FY2027 Appropriations Process (House and Senate bills): oH.R.6500 - Continuing Appropriations and Extensions Act, 2027 oH.R. 8845 - FY27 Commerce, Justice , Science Appropriations Bill oH.R. 9171 - FY27 Interior, Environment, and Related Agen",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TRA",
-     "description": "●H.R. 8870 - BUILD America 250 Act (reauthorization of surface transportation programs) ●Implementation of the Infrastructure Investment and Jobs Act ●Nominations for Cabinet-level positions, including hearings and confirmations by the U.S. Senate",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "MARCUS FAUST",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "OLIVIA SANFORD",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CAMILLE BIANCHINI",
-       "covered_position": "Intern for Senator Hatch (January 2016-April 2016)",
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "4baff0ec-53be-4c3e-8abf-b059fa696edd": [
-  {
-   "uuid": "4baff0ec-53be-4c3e-8abf-b059fa696edd",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-19T19:44:03-04:00",
-   "registrant": "OGR",
-   "client": "AMERICAN PETROLEUM INSTITUTE",
-   "own": null,
-   "income": "30000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "ENG",
-     "description": "Discussions related to oil and natural gas exports, diesel, energy policy, energy security, energy independence, energy infrastructure, oil and natural gas leasing, and permitting issues; H.R.4776, SPEED Act; S.3082, American Shores Protection Act of 2025; S.5653, Bipartisan American Affordability and Jobs Act of 2026; H.R.7831, License to Drill Act. Discussions related to the Administration's 2024-2029 Draft Proposed Outer Continental Shelf Oil and Gas Leasing Program.",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CONRAD LASS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "TUCKER SHUMACK",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "Discussions related to corporate taxation and energy related tax issues; H.R.1, One Big Beautiful Bill Act (P.L.119-21) implementation.",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CONRAD LASS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "TUCKER SHUMACK",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "MAR",
-     "description": "Monitoring issues related to Coast Guard Reauthorization. Issues related to legislation revitalizing the United States shipbuilding and commercial maritime industries; S.1541, SHIPS for America Act of 2025.",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CONRAD LASS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "TUCKER SHUMACK",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "FUE",
-     "description": "Discussions related to the Renewable Fuel Standard (RFS) Program including E15 and Small Refinery Waivers; S.593/H.R.1346, Nationwide Consumer and Fuel Retailer Choice Act of 2025; S.5526, Agricultural Act of 2026. Issues related to fuel sales to the military; FY2027 National Defense Authorization Act (S.4784).",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CONRAD LASS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "TUCKER SHUMACK",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "ENV",
-     "description": "Issues related to banning or limiting the sale of gas-powered vehicles. Issues related to Clean Air Act reforms.",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CONRAD LASS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "TUCKER SHUMACK",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "8aa76a1c-844e-4c06-ae85-982473e899d8": [
-  {
-   "uuid": "8aa76a1c-844e-4c06-ae85-982473e899d8",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T14:08:23-04:00",
-   "registrant": "AMERICAN LUNG ASSOCIATION",
-   "client": "AMERICAN LUNG ASSOCIATION",
-   "own": true,
-   "income": null,
-   "expenses": "70000.00",
-   "activities": [
-    {
-     "code": "BUD",
-     "description": "Issues related to lung disease treatment, prevention and research; public health; tobacco control and air pollution; Issues related to the Affordable Care Act; Issues related to COVID-19 Response; Issues related to infrastructure; Issues related to agency restructuring; Issues relating to FY26 appropriations; Issues relating to FY27 appropriations; S 317 Charitable Act; HR 801 Charitable Act; Consolidated Appropriations Act, 2026; Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026; Breaking the Gridlock Act; HR 9171, Department of In",
-     "contacted": [
-      "Centers For Disease Control & Prevention (CDC)",
-      "Environmental Protection Agency (EPA)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "Natl Institutes of Health (NIH)",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ELIZABETH SCOTT",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "NATALIA REYES BECERRA",
-       "covered_position": null,
-       "new": true
-      }
-     ]
-    },
-    {
-     "code": "CAW",
-     "description": "Issues related to the health impacts of air pollution and climate change; Issues related to air pollution from stationary and mobile sources; Issues related to the Clean Air Act; Issues related to California Clean Air Act waivers; Issues related to permitting and regulatory reforms; Issues related to infrastructure; Issues related to agency restructuring; Issues relating to FY26 appropriations; Issues relating to FY27 appropriations; Issues related to implementation of the Inflation Reduction Act; Issues related to appliance efficiency; issues related to prescribed burning; S1072 Stop Californ",
-     "contacted": [
-      "Centers For Disease Control & Prevention (CDC)",
-      "Energy, Dept of",
-      "Environmental Protection Agency (EPA)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "Interior, Dept of (DOI)",
-      "Internal Revenue Service (IRS)",
-      "Natl Highway Traffic Safety Administration (NHTSA)",
-      "Office of Management & Budget (OMB)",
-      "SENATE",
-      "Transportation, Dept of (DOT)",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "ELIZABETH SCOTT",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "HCR",
-     "description": "Issues related to lung disease treatment, prevention and research; Issues related to public health; Issues related asthma, COPD, influenza, lung cancer, pneumonia, pulmonary fibrosis, tuberculosis and other lung diseases; Issues related to tobacco cessation; Issues related to the Affordable Care Act; Issues related to agency restructuring; Issues related to the Childrens Health Insurance Program; Issues related to Medicaid; Issues related to ERISA; Issues related to COVID-19 Response; Issues related to vaccines; Issues related to infrastructure; Issues related to supplemental oxygen; Issues re",
-     "contacted": [
-      "Centers For Disease Control & Prevention (CDC)",
-      "Centers For Medicare and Medicaid Services (CMS)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "Natl Institutes of Health (NIH)",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "NATALIA REYES BECERRA",
-       "covered_position": null,
-       "new": true
-      }
-     ]
-    },
-    {
-     "code": "MED",
-     "description": "Issues relating to FY25 appropriations; Issues relating to the Presidents FY26 budget; Issues related to asthma, COPD, influenza, lung cancer, pneumonia, pulmonary fibrosis, tuberculosis and other lung diseases; Issues related to NIH reorganization; Issues related to agency restructuring; Issues related to lung disease treatment, prevention and research; Issues related to COVID-19; Issues related to telehealth; Issues related to infrastructure; Issues related to supplemental oxygen; Issues related to health equity; Issues related to Cancer Moonshot; Issues related to CDC public health workforc",
-     "contacted": [
-      "Centers For Disease Control & Prevention (CDC)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "Natl Institutes of Health (NIH)",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "NATALIA REYES BECERRA",
-       "covered_position": null,
-       "new": true
-      }
-     ]
-    },
-    {
-     "code": "MMM",
-     "description": "Issues related to lung disease treatment, prevention and research; Issues related to public health; Issues related to tobacco cessation; Issues related to health inequities; Issues related to Medicaid waivers; Issues related to agency restructuring; Issues related to the Affordable Care Act; Issues related to supplemental oxygen; Issues related to access to healthcare; Issues related to COVID-19 Response; Issues related to Medicaid; Issues related to infrastructure; Issues related to health equity; Issues related to the implementation of the No Surprises Act; Issues related to Medicaid; Issues",
-     "contacted": [
-      "Centers For Medicare and Medicaid Services (CMS)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "NATALIA REYES BECERRA",
-       "covered_position": null,
-       "new": true
-      }
-     ]
-    },
-    {
-     "code": "DEF",
-     "description": "Issues related to tobacco use, lung cancer, lung disease treatment, prevention and research; and public health; Issues relating to the Presidents FY25 budget; Issues relating to FY25 appropriations; Issues relating to FY26 appropriations; Issues relating to FY27 appropriations; Issues related to the Congressional Directed Medical Research Program; HR 4016 Department of Defense Appropriations Act, 2026; S 2572 Department of Defense Appropriations Act, 2026; HR 9495, Department of Defense Appropriations Act, 2027",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "NATALIA REYES BECERRA",
-       "covered_position": null,
-       "new": true
-      }
-     ]
-    },
-    {
-     "code": "TOB",
-     "description": "Issues related to lung disease treatment, prevention and research; Issues related to tobacco cessation; Issues related to agency restructuring; Issues related to smokefree air; Issues related to the Tobacco Control Act; Issues related to tobacco smuggling; Issues related to the Affordable Care Act; Issues related to menthol cigarettes; Issues related to tobacco prevention; Issues related to youth cessation research; Issues related to nicotine; Issues related to health equity; Issues related to COVID-19 Response; Issues related to tobacco litter; Issues related to synthetic nicotine; Issues rel",
-     "contacted": [
-      "Centers For Disease Control & Prevention (CDC)",
-      "Food & Drug Administration (FDA)",
-      "Health & Human Services, Dept of (HHS)",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "Issues related to taxes on tobacco products; Issues related to the Affordable Care Act; Issues related to COVID-19; Issues related to infrastructure; Issues relating to FY26 appropriations; Issues relating to FY27 appropriations; S 317 Charitable Act; HR 801 Charitable Act",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "ELIZABETH SCOTT",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "VET",
-     "description": "Issues related to lung disease treatment, prevention and research; Issues related to burn pits; Issues related to tobacco cessation; Issues related to smokefree air; Issues related to COVID-19 Response; Issues relating to FY26 appropriations; Issues relating to FY27 appropriations; S. 2171 A bill to amend title 38, united States Code, to prohibit smoking on the premises of any facility of the Veterans Health Administration, and for other purposes",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "RANJANA KODWANI",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "514a1d88-4eea-401a-94d5-81d5e5d52c47": [
-  {
-   "uuid": "514a1d88-4eea-401a-94d5-81d5e5d52c47",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-16T10:40:07-04:00",
-   "registrant": "SNYDER GRESSARD STRATEGY",
-   "client": "EARTHJUSTICE ACTION",
-   "own": false,
-   "income": "30000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "NAT",
-     "description": "Permitting Oil and Gas Liability waiver Stop Climate Shakedowns Act, H.R. 8330, S.4340 S. 5653, Bipartisan American Affordability and Jobs Act Toxic Substance Control Act",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "LORA SNYDER",
-       "covered_position": "yes",
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "FUE",
-     "description": "Oil and gas liability waiver Permitting",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "LORA SNYDER",
-       "covered_position": "yes",
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "d35624a5-313f-474c-9142-ca9973a86275": [
-  {
-   "uuid": "d35624a5-313f-474c-9142-ca9973a86275",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T10:29:46-04:00",
-   "registrant": "SIGHTLINE ADVOCACY, LLC",
-   "client": "TSMC ARIZONA",
-   "own": false,
-   "income": "50000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "CPI",
-     "description": "Issues related to the semiconductor industry; Export control measures on artificial intelligence hardware including legislation impacting export control process for advanced semiconductor technologies; H.R. 9340 - Ratepayer Protection Act; H.R. 4346 - CHIPS & Science Act; S. 1705/H.R. 3447 - Chip Security Act; S. 4281/H.R. 8170 - MATCH Act; H.R. 6207 - Chip EQUIP Act; H.R.10453 - Communications and Technology Transparency Act of 2026 S. 4784/H.R. 8800 - National Defense Authorization Act for Fiscal Year 2027",
-     "contacted": [
-      "Commerce, Dept of (DOC)",
-      "Executive Office of the President (EOP)",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "TYLER STEPHENS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "SARAH MOXLEY",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "S. 199/H.R. 33 - United States-Taiwan Expedited Double-Tax Relief Act;",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES"
-     ],
-     "lobbyists": [
-      {
-       "name": "TYLER STEPHENS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "SARAH MOXLEY",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "CAW",
-     "description": "Issues related to air and water permitting; H.R. 6373 - Air Permitting Improvements to Protect National Security Act of 2025; S.5653 - Bipartisan American Affordability and Jobs Act of 2026.",
-     "contacted": [
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "TYLER STEPHENS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "SARAH MOXLEY",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "13d8f5d3-2dac-4c21-a443-5811cc46c56a": [
-  {
-   "uuid": "13d8f5d3-2dac-4c21-a443-5811cc46c56a",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T19:39:07-04:00",
-   "registrant": "THEGROUP DC, LLC",
-   "client": "COMCAST CORPORATION",
-   "own": false,
-   "income": "50000.00",
-   "expenses": null,
-   "activities": [
-    {
-     "code": "TEC",
-     "description": "Permitting reform including pole attachments and easements in S. 5653 Bipartisan American Affordability and Jobs Act (BAAJA)",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "PAMELA THIESSEN",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ESTEFANIA RODRIGUEZ",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "4163eb0c-5ca7-489f-bbdb-5bf70f2ede92": [
-  {
-   "uuid": "4163eb0c-5ca7-489f-bbdb-5bf70f2ede92",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T13:17:52-04:00",
-   "registrant": "CHARTER COMMUNICATIONS, INC.",
-   "client": "CHARTER COMMUNICATIONS INC",
-   "own": true,
-   "income": null,
-   "expenses": "2230000.00",
-   "activities": [
-    {
-     "code": "COM",
-     "description": "H.R. 651 - Spectrum Pipeline Act of 2025 - all provisions. H.R. 791 - Foreign Anti-Digital Piracy Act - all provisions. S. 244 - ROUTERS Act - all provisions. H.R. 866 - ROUTERS Act - all provisions. S. 328 - Stop Sports Blackouts Act - all provisions. H.R. 888 - Stop Sports Blackouts Act of 2025 - all provisions. S. 792 - Government Spectrum Valuation Act - all provisions. S. 794 - A bill to require the Assistant Secretary of Commerce for Communications and Information to audit Federal spectrum - all provisions. S. 725 - Enhancing First Response Act - all provisions. Issues related to Federal",
-     "contacted": [
-      "Agriculture, Dept of (USDA)",
-      "Commerce, Dept of (DOC)",
-      "Executive Office of the President (EOP)",
-      "Federal Communications Commission (FCC)",
-      "Federal Trade Commission (FTC)",
-      "HOUSE OF REPRESENTATIVES",
-      "Natl Economic Council (NEC)",
-      "Office of Science & Technology Policy (OSTP)",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "ASHLEY HAYES",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RACHEL WELCH",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "SAUL HERNANDEZ",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "CATHERINE BOHIGIAN",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PAUL CANCIENNE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PATRICK WILLIAMS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "VIRGINIA ZIGRAS",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "Issues related to digital goods. P.L. 119-21 - One Big Beautiful Bill Act - implementation of provisions related to corporate tax.",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CATHERINE BOHIGIAN",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PAUL CANCIENNE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PATRICK WILLIAMS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "VIRGINIA ZIGRAS",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ASHLEY HAYES",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RACHEL WELCH",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "SAUL HERNANDEZ",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "2e19e49c-48f0-4e0e-82dd-cc037f7eb19c": [
-  {
-   "uuid": "2e19e49c-48f0-4e0e-82dd-cc037f7eb19c",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T20:55:46-04:00",
-   "registrant": "DUKE ENERGY CORPORATION",
-   "client": "DUKE ENERGY CORPORATION",
-   "own": true,
-   "income": null,
-   "expenses": "2190000.00",
-   "activities": [
-    {
-     "code": "HOM",
-     "description": "Implementation of 202C of the Federal Power Act (clearance with CESER office for extended grid needs) No specific legislation: Issues related to energy grid supply chain.",
-     "contacted": [
-      "Energy, Dept of",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TRA",
-     "description": "H.R. 5301, the Promoting Innovation in Pipeline Efficiency and Safety (PIPES) Act of 2025 No specific legislation: Surface transportation reauthorization generally.",
-     "contacted": [
-      "Energy, Dept of",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TEC",
-     "description": "No specific legislation: Spectrum issues generally NextNav Petition on 900Mhz",
-     "contacted": [
-      "Federal Communications Commission (FCC)",
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "BUD",
-     "description": "H.R. 9022 & Senate bill - Energy & Water Development and Related Agencies Appropriations Act, 2027 (specifically loan programs office, advanced nuclear, SMR, grid resiliency, nuclear fuels reprocessing, and siting of energy projects on Department of Energy sites). H.R.8646 & Senate bill - Agriculture, Rural Development, Food and Drug Administration, and Related Agencies Appropriations Act, 2027 (U.S. forest service permitting staff). H.R. 9171 & Senate bill - House and Senate Department of the Interior, Environment, and Related Agencies Appropriations bills for FY27 (specifically funding for n",
-     "contacted": [
-      "Energy, Dept of",
-      "Environmental Protection Agency (EPA)",
-      "HOUSE OF REPRESENTATIVES",
-      "Interior, Dept of (DOI)",
-      "Natl Economic Council (NEC)",
-      "Office of Management & Budget (OMB)",
-      "SENATE",
-      "Treasury, Dept of",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "ENG",
-     "description": "H.R. 1047 & S. 465 - Guaranteeing Reliability through the Interconnection of Dispatchable (GRID) Power Act (transmission and siting of large transmission infrastructure). H.R. 5600 - Streamlining Powerlines Essential to Electric Demand (SPEED) and Reliability Act (transmission market reform, siting of large transmission infrastructure, and interconnection queue reform). H.R. 3657 - The Hydropower Relicensing Transparency Act (uprating and approvals of hydropower turbine replacement). H.R. 3617 - Securing Americas Critical Materials Supply Act (uranium classification as a critical material). E.",
-     "contacted": [
-      "Council on Environmental Quality (CEQ)",
-      "Energy, Dept of",
-      "Federal Energy Regulatory Commission (FERC)",
-      "HOUSE OF REPRESENTATIVES",
-      "Interior, Dept of (DOI)",
-      "SENATE",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "ENV",
-     "description": "H.R. 4776 - Standardizing Permitting and Expediting Economic Development (SPEED) Act (reforming NEPA and section 401 and 404 of the Clean Water Act). P.L. 91-190 National Environmental Policy Act (categorical exclusions). P.L. 93-205 Endangered Species Act. H.R.161 - New Source Review Permitting Improvement Act S. 4944 - The American Energy and Mineral Infrastructure (AEMI) Act of 2026 No specific legislation: EPA regulations on Clean Air Act Section 111 d and b. Coal combustion residuals regulations Regulations on Effluent Limitation Guidelines (ELGs) Power demand resource adequacy. Good Neig",
-     "contacted": [
-      "Council on Environmental Quality (CEQ)",
-      "Energy, Dept of",
-      "Environmental Protection Agency (EPA)",
-      "HOUSE OF REPRESENTATIVES",
-      "Interior, Dept of (DOI)",
-      "Office of Management & Budget (OMB)",
-      "SENATE",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "P.L. 117-169 - Inflation Reduction Act Clean Energy Credits Implementation; P.L. 119-21 - One Big Beautiful Bill Act: issues including interest deductibility, 45U, 48E, 48Y, transferability, and qualifying bonus credits associated with 48E S. 3605 /H.R. 7450 Disaster Zone Energy Affordability and Investment Act H.R. 8482 - Nuclear Rate Stabilization Act S. 5641 Opportunities for Nuclear Energy Investment Act No specific legislation: 45U Gross Receipts definition Debt Issuance Guidance Modification of 48E",
-     "contacted": [
-      "Commerce, Dept of (DOC)",
-      "Energy, Dept of",
-      "HOUSE OF REPRESENTATIVES",
-      "Interior, Dept of (DOI)",
-      "SENATE",
-      "Treasury, Dept of",
-      "White House Office"
-     ],
-     "lobbyists": [
-      {
-       "name": "THOMAS CRAIG",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "PEPPER NATONSKI",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "MICHAEL ELMORE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DREW PRESTON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "LOUIS RENJEL",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "RYAN KEATING",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "DAISY GORDON",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ANNELISE FORSHEE",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JOHN WALLACE",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    }
-   ]
-  }
- ],
- "1f88b25d-25c8-4a90-9d68-b94ebf075d9b": [
-  {
-   "uuid": "1f88b25d-25c8-4a90-9d68-b94ebf075d9b",
-   "year": 2026,
-   "period": "third_quarter",
-   "type": "Q3",
-   "posted": "2026-10-20T14:47:57-04:00",
-   "registrant": "SOLAR ENERGY INDUSTRIES ASSOCIATION",
-   "client": "SOLAR ENERGY INDUSTRIES ASSOCIATION",
-   "own": true,
-   "income": null,
-   "expenses": "470000.00",
-   "activities": [
-    {
-     "code": "ENG",
-     "description": "Public Lands Issues in General Renewable Energy Policy Support of Efforts to Streamline Regulatory Siting and Permitting Transmission Processes for Renewable Energy Projects FY2027 Energy & Water Development Appropriations H.R. 9022 - DOE Solar Energy R&D Funding and State Energy Program FY2027 Agriculture Appropriations H.R. 8646 - Rural Energy for America Program Funding for DOE Solar and Storage Programs Energy Storage Issues General Solar Manufacturing Policy General Energy Storage and Transmission Policy Standardizing Permitting and Expediting Economic Development Act (SPEED), H.R. 4776 C",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "CHARLES BOLDEN",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JEREMY WOODRUM",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "JONATHAN IWASKIW",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ERIN DUNCAN",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "TAX",
-     "description": "Renewable Energy Tax Credits",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "JEREMY WOODRUM",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ERIN DUNCAN",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "BUD",
-     "description": "FY2027 Energy & Water Development Appropriations H.R 9022 - DOE Solar Energy R&D Funding and State Energy Program H.R. 9022 FY2027 Agriculture Appropriations - Rural Energy for America Program H.R. 8646 Funding for DOE Solar and Storage Programs",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "JONATHAN IWASKIW",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ERIN DUNCAN",
-       "covered_position": null,
-       "new": false
-      }
-     ]
-    },
-    {
-     "code": "AGR",
-     "description": "Agriculture and Solar Discussions House and Senate Farm Bill; H.R. 7567, the Farm, Food, and National Security Act of 2026 FY2027 Agriculture Appropriations - Rural Energy for America Program H.R. 8646 Agriculture Foreign Investment Disclosure Act",
-     "contacted": [
-      "HOUSE OF REPRESENTATIVES",
-      "SENATE"
-     ],
-     "lobbyists": [
-      {
-       "name": "JONATHAN IWASKIW",
-       "covered_position": null,
-       "new": false
-      },
-      {
-       "name": "ERIN DUNCAN",
+       "name": "JENNIFER BAKER REID",
        "covered_position": null,
        "new": false
       }
@@ -1471,19 +34,1748 @@
     },
     {
      "code": "TRD",
-     "description": "National Defense Authorization Act S.2296 Cyber and Supply Chain Issues",
+     "description": "Meetings with the Administration, House and Senate offices on the effects of steel/aluminum tariffs on the fastener industry; the need for exemptions for Canada/Mexico; opposition to Section 232 copper tariffs (no specific bills)",
+     "contacted": [
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "U.S. International Trade Commission (ITC)",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "LAURIN BAKER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JENNIFER BAKER REID",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Meetings with House and Senate offices regarding support for extending the 199a deduction (HR703/S213); support for full expensing/bonus depreciation (HR 574/S 187); support for fixing the R&D tax credit (HR 1990); fixing the limits on business interest decuductions (HR 1347/S559); support for repealing the estate tax (HR 1301/S 587). Overall support for extending the 2017 TCJA tax provisions before they expire in 2025.",
      "contacted": [
       "HOUSE OF REPRESENTATIVES",
       "SENATE"
      ],
      "lobbyists": [
       {
-       "name": "JEREMY WOODRUM",
+       "name": "JENNIFER BAKER REID",
        "covered_position": null,
        "new": false
       },
       {
-       "name": "ERIN DUNCAN",
+       "name": "LAURIN BAKER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "5cb2d813-a844-40ac-a6e4-99edf928ddfd": [
+  {
+   "uuid": "5cb2d813-a844-40ac-a6e4-99edf928ddfd",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-04-14T13:44:53-04:00",
+   "registrant": "KANSAS FARM BUREAU",
+   "client": "KANSAS FARM BUREAU",
+   "own": true,
+   "income": null,
+   "expenses": "40000.00",
+   "activities": [
+    {
+     "code": "AGR",
+     "description": "Farm Bill Reauthorization & Emergency Commodity Assistance Program (ECAP) Commodity Credit Corporation Conservation Program implementation including EQIP and CSP Environmental Quality Incentive Program (EQIP) Conservation Stewardship Program (CSP) Partnership for Climate Smart Agriculture Crop Insurance Livestock Natural Disaster Assistance Growing Climate Solutions Act Implementation Regional Partnership Program (RCPP)",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CAW",
+     "description": "Waters of the United States Meat and Poultry Effluent Limitation Guidelines Flint Hills Smoke Management Plan",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Army, Dept of (Corps of Engineers)",
+      "Environmental Protection Agency (EPA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Biodiesel Tax Credits Production Tax Credits for Renewable Fuels and Renewable Energy Renewable Energy Tax Credits Capital Gains Taxes + Stepped-up Basis Estate Tax Repeal Reform Cost Recovery and Depreciation Issues Extend Bonus Depreciation Business Income Deduction Corporate Tax Rate Forest Reforestation Tax Credit Like-Kind Exchanges (Section 1031) S. 1706, The Main Street Tax Certainty Act S. 1108, The Death Tax Repeal Act the American Families and Jobs Act (H.R. 3936, H.R. 3937, H.R. 3938) H.R. 7024 - The Tax Relief for American Families and Workers Act Clean Fuel Production Tax Credit S",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRD",
+     "description": "Implementation of Phase I of US-China Trade Agreement US Trade Negotiations with Other Nations PL 480, Food for Peace Food for Progress McGovern Dole, International Food for Education",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRA",
+     "description": "Future highway and transportation funding Electronic Logging Devices Infrastructure Supply Chain Water Resources Development Act Hours of Service Regulations",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "Transportation, Dept of (DOT)"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "IMM",
+     "description": "General Immigration Reform Border Security H-2A Legislative Reforms Adverse Effective Wage Rate (AEWR) Farm Workforce Modernization Act",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "FIN",
+     "description": "General Concerns and Reporting Requirements on Farms and Ranches Protect Farmers from the SEC Act Implementation of the Corporate Transparency Act Basel III Endgame Joint Proposed Rulemaking",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "Renewable Fuel Standard/Renewable Volume Obligation Production Tax Credits for Renewable Fuels and Renewable Energy Year round E15 Availability Encourage domestic energy production",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Environmental Protection Agency (EPA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "RYAN FLICKNER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "f80ca27e-214d-4ace-bd70-6f1a1ef8fb82": [
+  {
+   "uuid": "f80ca27e-214d-4ace-bd70-6f1a1ef8fb82",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-04-21T18:02:33-04:00",
+   "registrant": "NATIONAL CORN GROWERS ASSN",
+   "client": "NATIONAL CORN GROWERS ASSN",
+   "own": true,
+   "income": null,
+   "expenses": "110000.00",
+   "activities": [
+    {
+     "code": "AGR",
+     "description": "H.R. 8567 Farm Food and National Security Act of 2024 Farm Bill Commodity Programs Farm Bill Conservation Programs Support a Mandatory Base Acre Update Food and Agriculture Budget Agriculture Appropriations Bill USDA part 340 regulations FIFRA/Pesticide Registration Plant Incorporated Protectants Updates Research issues from USDA REE (Research Education and Economic) USDA and EPA regulation of biotechnology Herbicide Resistance Management PRIA: Pesticide Registration Improvement Act Implementation The National Bioengineered Food Disclosure Act Implementation Agriculture Disaster Aid Regulation",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Office of Management & Budget (OMB)",
+      "SENATE",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "COLLEEN WILLARD",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "GERALD STOSKOPF",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "MATTHEW ZIEGLER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "NANCY MARTINEZ",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "SADIE LACKEY",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "BUD",
+     "description": "Support increase in MAP and FMD Funding Appropriations for the Navigation and Ecosystems Sustainability Program for locks on the Upper Mississippi and Illinois Rivers Biotechnology Regulatory Efficiency and Predictability USDA NRCS Funding Funding for mandatory Farm Bill programs Funding for international food assistance programs Support funding for the Agriculture Genomes to Phenomes Initiative (AG2PI) Support funding to update a study related to the MOVES model Support American Relief Act Support Economic Assistance for Row Crop Producers Budget Reconciliation process",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Office of Management & Budget (OMB)",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "COLLEEN WILLARD",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "GERALD STOSKOPF",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "NANCY MARTINEZ",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "SADIE LACKEY",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CAW",
+     "description": "Climate Change Wetlands Regulation Hypoxia Clean WAter Act: NPDES, CAFOs, TMDLs Farm Bill Conservation Program Atrazine regulations NPDES permits for pesticide applications Pesticide Spray Drift guidance and label languages Oppose mandatory numeric nutrient criteria development under the Clean Water Act Waters of the US (WOTUS) rule implementation Review of neonicotinoid pesticides and effects on pollinators National Ambient Air Quality Standards (NAAQS/CWA) Development of carbon and water quality trading programs at USDA Endangered Species Act Biogenic CO2 Emissions Climate and Conservation m",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "COLLEEN WILLARD",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "GERALD STOSKOPF",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "Support Renewable Fuel Standard Support renewable fuels infrastructure Support Corn-based Ethanol Education of renewable volume obligations Support Sustainable Aviation Fuel/Clean Fuel Tax Credit",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Energy, Dept of",
+      "Environmental Protection Agency (EPA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "MATTHEW ZIEGLER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KAYTLIN BEMIS",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "FUE",
+     "description": "Congressional Issues: Support Renewable Fuels Standard Support REnewable Fuels Infrastructure Support Corn-Based Ethanol Education of renewable volume obligations Education on Reid Vapor Pressure Support Sustainable Aviation Fuel Support Low Carbon Fuel Policy Support S. 944/H.R. 5089 Next Generation Fuels Act of 2023 Support the use of year-round E-15 Executive Branch Issues: All aspects detailing the implementation of the Renewable Fuels Standard Renewable Volume Obligations (RVOs) Renewable Fuels Infrastructure Education on Reid Vapor Pressure Support Sustainable Aviation Fuel/Clean Fuel Ta",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Office of Management & Budget (OMB)",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "MATTHEW ZIEGLER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRA",
+     "description": "Activities related to locks and dams on the Upper Mississippi and Illinois Rivers Concerns regarding Section 301 Shipping Fee Proposal",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Army, Dept of (Corps of Engineers)",
+      "HOUSE OF REPRESENTATIVES",
+      "Interior, Dept of (DOI)",
+      "SENATE",
+      "Transportation, Dept of (DOT)",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "KAYTLIN BEMIS",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRD",
+     "description": "International Biotechnology regulatory issues Support Market Access Program Support Foreign Market Development Program USMCA Trade Agreement Implementation Oppose Mexico GM Corn Ban Sanitary and Phytosanitary barriers to trade Low Level Presence Policy Issues Plant Breeding Innovation Policy Oppose tariffs on agricultural products Support Trade Assistance for farmers Maximum Residue Levels (MRLs) International Food Aid proposals Generalized System of Preferences Support foreign market access for corn Concerns regarding Section 301 Shipping Proposal",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Commerce, Dept of (DOC)",
+      "Executive Office of the President (EOP)",
+      "Federal Trade Commission (FTC)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "U.S. International Trade Commission (ITC)",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "MATTHEW ZIEGLER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "GERALD STOSKOPF",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "NANCY MARTINEZ",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KAYTLIN BEMIS",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Extend Tax Cuts and Jobs Act Provisions Preserve Benefits of Section 199 Qualified Business Income Deduction provision, support of permanent tax cuts for pass-through entities Support current estate tax exemptions and rates Oppose legislation to eliminate the step-up basis provisions Protect farmers' use of cash method accounting Support 1031 Like Kind Exchanges Support Energy Tax Credits/Incentives for Ethanol Support Tax incentives for Biobased materials. 45Z Tax Credit for Sustainable Aviation Fuel Support Section 179 Bonus depreciation",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "GERALD STOSKOPF",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "MATTHEW ZIEGLER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KAYTLIN BEMIS",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "FOO",
+     "description": "Implementation of USMCA Food and Agriculture Budget Animal and Plant Genome Editing U.S. Food Aid Programs",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "U.S. Trade Representative (USTR)"
+     ],
+     "lobbyists": [
+      {
+       "name": "NANCY MARTINEZ",
+       "covered_position": null,
+       "new": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ea10c6e1-7cd7-4ce3-9827-259a7f2832a3": [
+  {
+   "uuid": "ea10c6e1-7cd7-4ce3-9827-259a7f2832a3",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-06-30T13:26:10-04:00",
+   "registrant": "WYMAN ASSOCIATES",
+   "client": "DISTRIBUTION CONTRACTORS ASSOCIATION",
+   "own": false,
+   "income": "28500.00",
+   "expenses": null,
+   "activities": [
+    {
+     "code": "TRA",
+     "description": "Pipeline safety legislation",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "Permit reform - NEPA - Clean Water Act Sec 401",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Estate Tax Repeal",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "40dd34a6-ee70-4466-9d6b-551b56004d71": [
+  {
+   "uuid": "40dd34a6-ee70-4466-9d6b-551b56004d71",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-05-13T13:16:20-04:00",
+   "registrant": "POTOMAC GOVERNMENT RELATIONS, LLC",
+   "client": "AMERICAN FOUNDRY SOCIETY",
+   "own": false,
+   "income": "30000.00",
+   "expenses": null,
+   "activities": [
+    {
+     "code": "LBR",
+     "description": "OSHA Proposed Rule on Heat Injury and Illness Prevention in Outdoor and Indoor Work Settings",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "STEPHANIE SALMON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENV",
+     "description": "Rebalance Regulations that are driving up costs and undermining manufacturing competitiveness including need to revise the Environmental Protection Agencys PM2.5",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "STEPHANIE SALMON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Main Street Tax Certainty Act - H.R. 703/ S. 213 - Support bill which permanently extends the Section 199A of the Internal Revenue Code, which is slated to expire at the end of this year. American Innovation and R&D Competitiveness Act - H.R. 1990 - Support bill which permanently allows for immediate research and development expensing looking back to 2022 when the provision expired. Death Tax Repeal Act - H.R. 1301 / S. 587 - Support measure which would permanently repeal the federal estate tax and generation-skipping transfer taxes, reduce the federal gift tax from 40 percent to 35 percent, a",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "STEPHANIE SALMON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRD",
+     "description": "Fighting Trade Cheats Act of 2025 (H.R. 1284) - Support bill which aims to strengthen enforcement of U.S. customs laws and deter trade fraud, particularly concerning customs violations and unfair trade practices. Leveling the Playing Field Act 2.0 (H.R.1548/S.691/) - Support bill that updates U.S. trade remedy law to combat Chinas anti-free market trade practices. Protecting American Industry & Labor from International Trade Crimes Act (H.R. 1869) - Support bill which sets up a structure to criminally prosecute serious trade crimes. Fighting Trade Cheats Act (H.R. 1284) -",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "STEPHANIE SALMON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "GRID Power Act - (H.R. 1047/S.465) - The bill would enable grid operators to expedite consideration of power generation projects that improve the reliability of the electric grid. Need for Permitting Reform",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "STEPHANIE SALMON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "5df0ab6e-38a4-481a-9f6f-05d6545fb4fd": [
+  {
+   "uuid": "5df0ab6e-38a4-481a-9f6f-05d6545fb4fd",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "1A",
+   "posted": "2025-04-21T14:51:02-04:00",
+   "registrant": "CONSTRUCTION INDUSTRY ROUND TABLE",
+   "client": "CONSTRUCTION INDUSTRY ROUND TABLE",
+   "own": true,
+   "income": null,
+   "expenses": "66500.00",
+   "activities": [
+    {
+     "code": "LBR",
+     "description": "CIRT/Build America Local coalition (a) urged President-elect Trump to repeal Bidens EO 14063, and (b) called upon Congress to pass the Fair & Open Competition Act eliminating Bidens EO 14603, and related rule mandating use of PLAs for Federal Construction Projects over $35 million. As part of the Coalition for a Democratic Workplace, CIRT opposes a bill introduced S.844 the Faster Labor Contracts Act seeking to force contract terms without consent of the employees or companies. CIRT joined the Coalition for a Democratic Workplace, on two letters regarding similar/companion matters: (a) to rais",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "Justice, Dept of (DOJ)",
+      "Labor, Dept of (DOL)",
+      "SENATE",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "MARK CASSO",
+       "covered_position": "President",
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "CIRT joined Family Business Coalition and FBETC, broad cross-sections of organizations and companies, to strongly support introduction and passage of a new Death Tax Repeal Act of 2025 in the 119th Congress. The MAIN STREET coalition, joined by CIRT, voiced support for a proposed bill Main Street Certainty Act of 2025 that seeks to make permanent the 20% deduction for small- and family-owned businesses (Section 199A). CIRT, as part of the MAIN STREET coalition, urged Congress to prevent massive tax hikes on businesses by quickly adopting the House budget resolution before the body. [Regulatory",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "Treasury, Dept of",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "MARK CASSO",
+       "covered_position": "President",
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ab95da16-8b2c-462f-a1b0-d3970f556784": [
+  {
+   "uuid": "ab95da16-8b2c-462f-a1b0-d3970f556784",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-04-17T15:33:27-04:00",
+   "registrant": "ASSOCIATED EQUIPMENT DISTRIBUTORS",
+   "client": "ASSOCIATED EQUIPMENT DISTRIBUTORS",
+   "own": true,
+   "income": null,
+   "expenses": "80000.00",
+   "activities": [
+    {
+     "code": "TAX",
+     "description": "Urged Congress to support legislation in favor of Section 199A deduction (Main Street Tax Certainty Act (S. 213/H.R. 703. Supported 100 percent bonus depreciations inclusion in the reconciliation package and the ALIGN Act (S. 187/H.R. 574). Supported the Death Tax Repeal Act (S. 587/HR 1301) to permanently repeal the federal estate tax. Urged Congress to pass an EV Fee to assist in funding infrastructure investment in roads and highways. Educated lawmakers about the importance of passing a timely surface transportation reauthorization bill.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRD",
+     "description": "Educated Congress about the impact of tariffs on the equipment industry. Advocated for the rollback of Sec. 232 and Sec. 301 tariffs.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE",
+      "U.S. Trade Representative (USTR)",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "LBR",
+     "description": "Opposed the Richard L. Trumka Protecting the Right to Organize (PRO) Act (H.R. 20, S. 567). Advocated for the Department of Labor to delay its final overtime rule to allow for judicial review.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "Labor, Dept of (DOL)",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "AGR",
+     "description": "Urged Congress to introduce and support a Farm Bill. Urged lawmakers, as part of the Farm Bill, to include provisions to buttress the safety net for farmers and ranchers, incentivize precision agriculture technologies, support biofuels, enhance the flexibility of conservation programs, promote U.S. crops in international markets, and invest in rural infrastructure.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CSP",
+     "description": "Engaged Congress to address industry concerns around Right to Repair issues regarding heavy equipment.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "IMM",
+     "description": "Urged Congress to support bipartisan Immigration Reform.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "EDU",
+     "description": "Urged Congress to reauthorize WIOA. Supported post-secondary education initiatives such as expanding short-term Pell Grants and other grants to support workforce initiatives for skilled trades.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "DANIEL FISHER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JONATHON PORTER",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "d7897c96-13b5-4c81-ad1a-4ad9fcee90c9": [
+  {
+   "uuid": "d7897c96-13b5-4c81-ad1a-4ad9fcee90c9",
+   "year": 2025,
+   "period": "second_quarter",
+   "type": "Q2",
+   "posted": "2025-07-19T11:53:53-04:00",
+   "registrant": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "client": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "own": true,
+   "income": null,
+   "expenses": "110000.00",
+   "activities": [
+    {
+     "code": "FAM",
+     "description": "Advocacy against harmful restrictions on abortion in Women's Health Protection Act, S. 2150 (Senate) Advocacy against provision in reconciliation bill restricting insurance coverage of abortion (Senate) Advocacy for My Body, My Data Act (Senate) Advocacy for Protect IVF Act (Senate) Advocacy for a bill to restore a federal right to abortion (House and Senate) Advocacy against judicial nominees (Senate) Advocacy for emergency abortion care (House and Senate) Advocacy against Hyde and Weldon Amendment (House) Advocacy for HEAL for Immigrant Families Act (House and Senate) Advocacy for WHPA (Hous",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "LEILA ABOLFAZLI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "EMILY MARTIN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KATHERINE O'CONNOR",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JACQUELYN WANG",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "MMM",
+     "description": "Advocacy against to One Big Beautiful Bill Act (HR 1) Hands Off Medicaid & SNAP Act (HR 2753",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EMILY MARTIN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "AMY MATSUI",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "BUD",
+     "description": "Advocacy in opposition to One Big Beautiful Bill Act Advocacy for programs supporting women and families in budget appropriations process Advocacy against cuts to income security/child care programs in reconciliation bill (House and Senate) Advocacy in support of legislation expanding privacy for reproductive health information (House and Senate) Advocacy against AI preemption language in reconciliation bill (H.R. 1) (House and Senate) Advocacy in support of funding for the U.S. Equal Employment Opportunity Commission (House) Advocacy in support of funding for the Office of Federal Contract Co",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "ADRIENNE DERVARTANIAN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "SAWYEH ESMAILI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "TALIA GROSSMAN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "SARAH HASSMER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "FATIMA GRAVES",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "EMILY MARTIN",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "AMY MATSUI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "WHITNEY PESEK",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "MARIBEL RAMOS",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "AMY ROYCE",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KATHERINE SANDSON",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JULIE VOGTMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CIV",
+     "description": "Fit to Serve Act, H.R. 3569/S. 2006 (House and Senate) Advocacy for legislation to strengthen equal pay protections (Paycheck Fairness Act) (House) Advocacy for legislation to promote accountability for judicial misconduct (TRUST Act) (House) Advocacy for Abortion is Health Care Everywhere Act Advocacy for Equality Act Advocacy for the Justice for All Act of 2025, H.R.1354. (House) Advocacy for legislation to codify antidiscrimination protections and affirmative action requirements for federal contractors (Senate) Advocacy against proposed private school voucher program on budget reconciliatio",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "GRETCHEN BORCHELT",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "GAYLYNN BURROUGHS",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "ADRIENNE DERVARTANIAN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "BAYLISS FIDDIMAN",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "LAUREN KHOURI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "EMILY MARTIN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "FATIMA GRAVES",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "MARIBEL RAMOS",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KATHERINE SANDSON",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JACQUELYN WANG",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "DIANA RAMIREZ",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "EDU",
+     "description": "Advocacy against the Educational Choice for Children Act, HR. 833 (House) Advocacy for Helping Student Parent Succeed Act, H.R. 3985 (House) Advocacy for Understanding Student Parents Outcomes Act, H.R. 6309 (House) Advocacy for appropriations funding to support students and educators (House) Advocacy for Child Care for Working Families Act (S.2295) (Senate) Advocacy for federal child care legislation Advocacy for the Books Save Lives Act, H.R.6830 (House) Advocacy for the Ending Pushout Act, H.R.2738 (House) Advocacy against proposed private school voucher program on budget reconciliation bil",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "GAYLYNN BURROUGHS",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "BAYLISS FIDDIMAN",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "WHITNEY PESEK",
+       "covered_position": null,
+       "new": true
+      }
+     ]
+    },
+    {
+     "code": "HCR",
+     "description": "Advocacy in support of legislation expanding privacy for reproductive health information (House and Senate) Advocacy against repealing reproductive health clinic security enforcement legislation (House) Advocacy for sexual and reproductive health care priorities for NDAA including feedback on amendment related to the availability of menstrual products at Department of Defense facilities (House) Advocacy for comprehensive sex education in Real Education and Access for Healthy Youth Act, S. 1910 and H.R. 3527 (House and Senate) Advocacy on behalf of the Free the Pill Coalition for expanded over ",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "LEILA ABOLFAZLI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "GRETCHEN BORCHELT",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "SAWYEH ESMAILI",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "GALINA VARCHENA",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "JACQUELYN WANG",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "DORIANNE MASON",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "LBR",
+     "description": "Advocacy for the Family and Medical Leave Insurance (FAMILY) Act (House and Senate) Advocacy for the Healthy Families Act (House and Senate) Advocacy for the Schedules That Work Act (House and Senate) Advocacy for the Part Time Worker Bill of Rights Act (House and Senate) Advocacy for Raise the Wage Act (House & Senate) Advocacy for Restoring Overtime Pay Act (Senate) Advocacy for Protected Time Off Act (House) Advocacy against the nomination of Jonathan Berry as Solicitor of Labor (Senate) Advocacy for worker protections at DOL (House and Senate) Advocacy for continued support for WANTO and F",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "GAYLYNN BURROUGHS",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ADRIENNE DERVARTANIAN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LAUREN KHOURI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JACQUELYN WANG",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JULIE VOGTMAN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LAURA NAREFSKY",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Advocacy against tax cuts for the wealthy and big corporations in the One Big Beautiful Bill Act (House and Senate) Advocacy against cuts to health care, education and nutrition assistance in the One Big Beautiful Bill Act (House and Senate) Advocacy against the Earned Income Tax Credit pre-certification provision in the One Big Beautiful Bill Act (House and Senate) Advocacy against the Child Tax Credit Social Security requirement in the One Beautiful Bill Act (House and Senate) Advocacy for reconciliation bill that supports needs of women and families (House, Senate) Advocacy against tax prov",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "KATHYRN MENEFEE",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "EMILY MARTIN",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "AMY MATSUI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "AMY ROYCE",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JULIE VOGTMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "DEF",
+     "description": "Opposition to the nomination of Anthony Tata as Under Secretary of Defense for Personnel and Readiness (Senate) Advocacy to assist partners in opposing the nomination of a harmful Department of Defense appointee. (Senate)",
+     "contacted": [
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "GAYLYNN BURROUGHS",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "JACQUELYN WANG",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "VET",
+     "description": "Advocacy for legislation to codify abortion access at Veterans Affairs (House)",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES"
+     ],
+     "lobbyists": [
+      {
+       "name": "GRETCHEN BORCHELT",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "f1b0dad4-b4e9-4d5f-a6fe-dac90c0649f0": [
+  {
+   "uuid": "f1b0dad4-b4e9-4d5f-a6fe-dac90c0649f0",
+   "year": 2025,
+   "period": "first_quarter",
+   "type": "Q1",
+   "posted": "2025-04-17T14:56:07-04:00",
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "own": true,
+   "income": null,
+   "expenses": "1820000.00",
+   "activities": [
+    {
+     "code": "TAX",
+     "description": "Tax Cuts and Job Act Permanency NMHC supports making permanent individual tax rates and the 20 percent qualified business income tax deduction that expire at the end of 2025. NMHC supports making permanent the Estate Tax rules enacted as part of the Tax Cuts and Jobs Act of 2017 (TCJA). In TCJA, Congress, doubled the estate tax exclusion through 2025 while retaining a top tax rate of 40 percent and stepped-up basis rules. H.R. 703, Main Street Tax Certainty Act, to amend the Internal Revenue Code of 1986 to make permanent the deduction for qualified business income, all provisions. S. 213, Mai",
+     "contacted": [
+      "Council of Economic Advisers (CEA)",
+      "Energy, Dept of",
+      "Environmental Protection Agency (EPA)",
+      "Federal Communications Commission (FCC)",
+      "Federal Housing Finance Agency (FHFA)",
+      "Homeland Security, Dept of (DHS)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "Labor, Dept of (DOL)",
+      "Natl Economic Council (NEC)",
+      "Office of Management & Budget (OMB)",
+      "President of the U.S.",
+      "Securities & Exchange Commission (SEC)",
+      "SENATE",
+      "Vice President of the U.S."
+     ],
+     "lobbyists": [
+      {
+       "name": "MATTHEW BERGER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "BERNARD FULTON",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "HOU",
+     "description": "Administration: Policies affecting apartment operations and management, specifically consumer reporting, resident screening (financial, criminal, resident history), consumer debt collection and eviction. Issues pertaining to addressing the nations housing affordability crisis and undersupply of housing. Nominations Supported the nomination of William (Bill) Pulte to serve as the Director of the Federal Housing Finance Agency (FHFA). LEB, BF Supported the nomination of Scott Turner to serve as the Secretary of the U.S. Department of Housing and Urban Development (HUD). LEB BF Supported the nomi",
+     "contacted": [
+      "Agriculture, Dept of (USDA)",
+      "Council of Economic Advisers (CEA)",
+      "Energy, Dept of",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "Federal Communications Commission (FCC)",
+      "Federal Housing Finance Agency (FHFA)",
+      "Homeland Security, Dept of (DHS)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "Labor, Dept of (DOL)",
+      "Natl Economic Council (NEC)",
+      "Office of Management & Budget (OMB)",
+      "President of the U.S.",
+      "Securities & Exchange Commission (SEC)",
+      "SENATE",
+      "Vice President of the U.S.",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "MATTHEW BERGER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "BERNARD FULTON",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "DAVID BORSOS",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "LBR",
+     "description": "Standard for Determining Joint Employer Status 88 FR 73946 Oct. 27, 2023 29 CFR Part 103 Defining and Delimiting the Exemptions for Executive, Administrative, Professional, Outside Sales, and Computer Employees 89 FR 32842 Apr. 26, 2024 29 CFR Part 541 Updating the Davis-Bacon and Related Acts Regulations 88 FR 57526 Aug. 23, 2023 29 CFR Parts 1, 3, and 5 Notice of Proposed Rulemaking on Heat Injury and Illness Prevention in Outdoor and Indoor Work Settings (Docket No. OSHA-2021- 0009) Supported the nomination of Lori Chavez-DeRemer to serve as the Secretary of the U.S. Department of Labor",
+     "contacted": [
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "Labor, Dept of (DOL)",
+      "SENATE",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "FIN",
+     "description": "Implementation of Corporate Transparency Act and potential of delay of deadline of reporting requirements or repeal or reporting requirements. Department of the Treasury, Financial Crimes Enforcement Network, 31 CFR Part 1010.380, RIN 1506-AB49, Beneficial Ownership Information Reporting Requirement Revision and Deadline Extension. Beneficial Ownership Information Reporting Requirement 87 FR 59498 Sept. 30, 2022 31 CFR Part 1010 H.R. 425, to repeal the Corporate Transparency Act, all provisions. S. 100, a bill to repeal the Corporate Transparency Act, all provisions. Issues pertaining to GSE r",
+     "contacted": [
+      "Federal Housing Finance Agency (FHFA)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "SENATE",
+      "Treasury, Dept of"
+     ],
+     "lobbyists": [
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "MATTHEW BERGER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "DAVID BORSOS",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "BERNARD FULTON",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "INS",
+     "description": "Public policies affecting risk management for flood, terrorism, disaster, cyber, business interruption, liability, builders risk, workers compensation, pandemic and the cost and availability of insurance utilized by multifamily firms. Issues pertaining to the rising cost of insurance for multifamily housing providers and its impact on housing affordability. Issues pertaining to pre disaster mitigation and climate resiliency efforts. National Flood Insurance Program policies, guidance, and requirements affecting existing and future multifamily and single-family properties.",
+     "contacted": [
+      "Executive Office of the President (EOP)",
+      "Federal Housing Finance Agency (FHFA)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "SENATE",
+      "Treasury, Dept of",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": true
+      },
+      {
+       "name": "BERNARD FULTON",
+       "covered_position": null,
+       "new": true
+      }
+     ]
+    },
+    {
+     "code": "HOM",
+     "description": "Federal policies affecting data security, breach notification, privacy policies and artificial intelligence affecting owners, developers, managers, and suppliers of the multifamily industry. Public policies affecting risk management for flood, terrorism, disaster, cyber pandemic, and other areas of risk faced by multifamily firms. H.R. 8818 (118th Congress), the American Privacy Rights Act (APRA) Cyber Incident Reporting for Critical Infrastructure Act (CIRCIA) Reporting Requirements Rulemaking: Docket Number CISA-2022-0010",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TEC",
+     "description": "Broadband deployment, maintenance, access, affordability, and adoption issues at multifamily communities. Federal policies impacting availability, affordability and reliability of voice, video and data services to multifamily housing communities, including but not limited to inside wiring, broadband and cellular services. Issues surrounding the risks and opportunities posed by artificial intelligence and other emerging technologies on rental housing financing, development, and property operations. Federal policies affecting usage of data, artificial intelligence, software, and other emerging t",
+     "contacted": [
+      "Executive Office of the President (EOP)",
+      "Federal Communications Commission (FCC)",
+      "Federal Trade Commission (FTC)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "SENATE",
+      "White House Office"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "MATTHEW BERGER",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "LISA BLACKWELL",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CPT",
+     "description": "Federal policies on patent enforcement and litigation impacting the rental housing industry. Federal policies surrounding music and audiovisual copyright law and licensing. U.S. Copyright Office, Docket No. 2025-1, Notice of Inquiry on Issues Related to Performing Rights Organizations.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "POS",
+     "description": "Federal policies affecting mail and parcel delivery service to rental housing communities.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "IMM",
+     "description": "Issues related to immigration reform and other related proposals that affect the multifamily housing industry. Reforms to the Department of Labor (DOL) H-2B Program and other foreign worker visa programs.",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": true
+      }
+     ]
+    },
+    {
+     "code": "DEF",
+     "description": "Military Housing Privatization Initiative / Basic Allowance for Housing",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "CAW",
+     "description": "Waters of the U.S. Rule (WOTUS)-Issues related to New Rule Promulgation and Implementation - 88 FR 61964 Revised Definition of Waters of the United States (WOTUS); Conforming",
+     "contacted": [
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "Building Codes / Building Performance Standards / DOE Building Codes Program Appliance and Equipment Efficiency Standards / DOE Appliance Efficiency Program 86 FR 73947 Energy Conservation Program for Appliance Standards: Energy Conservation Standards for Residential Furnaces and Commercial Water Heaters 89 FR 37778 Energy Conservation Program: Energy Conservation Standards for Consumer Water Heaters 89 FR 11434 Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products 89 FR 19026 Energy Conservation Program: Energy Conservation Standards for Residen",
+     "contacted": [
+      "Energy, Dept of",
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "KEVIN DONNELLY",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "ALEX EVELAND",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENV",
+     "description": "Building Codes / Resiliency Climate Change Building Health and Performance Requirements (Indoor Air Quality; HVAC) Lead in Housing - 89 FR 89416 Reconsideration of the Dust-Lead Hazard Standards and Dust-Lead Post Abatement Clearance Levels EPA Refrigerant Transition Issues - 88 FR 88825 Phasedown of Hydrofluorocarbons: Technology Transitions Program Residential and Light Commercial Air Conditioning and Heat Pump Sector",
+     "contacted": [
+      "Environmental Protection Agency (EPA)",
+      "Executive Office of the President (EOP)",
+      "HOUSE OF REPRESENTATIVES",
+      "Housing & Urban Development, Dept of (HUD)",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "PAULA CINO",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TRA",
+     "description": "Reform of the Transportation Infrastructure Finance and Innovation Act (TIFIA) Program",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "BERNARD FULTON",
+       "covered_position": null,
+       "new": false
+      },
+      {
+       "name": "CYNTHIA CHETTI",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "37cf2f25-63ad-4701-80b7-7a25247b0488": [
+  {
+   "uuid": "37cf2f25-63ad-4701-80b7-7a25247b0488",
+   "year": 2025,
+   "period": "fourth_quarter",
+   "type": "Q4",
+   "posted": "2026-02-18T22:10:09-05:00",
+   "registrant": "WYMAN ASSOCIATES",
+   "client": "PENNSYLVANIA UTILITY CONTRACTORS ASSOCIATION",
+   "own": false,
+   "income": "12000.00",
+   "expenses": null,
+   "activities": [
+    {
+     "code": "TRA",
+     "description": "Water infrastructure funding Pipeline safety legislation",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "TAX",
+     "description": "Estate Tax Reform",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
+       "covered_position": null,
+       "new": false
+      }
+     ]
+    },
+    {
+     "code": "ENG",
+     "description": "Permit reform",
+     "contacted": [
+      "HOUSE OF REPRESENTATIVES",
+      "SENATE"
+     ],
+     "lobbyists": [
+      {
+       "name": "EBEN WYMAN",
        "covered_position": null,
        "new": false
       }
