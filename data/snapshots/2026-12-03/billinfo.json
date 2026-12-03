@@ -1755,6 +1755,19 @@
    "title": "To amend the Federal Food, Drug, and Cosmetic Act to increase transparency in generic drug applications.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1843"
   },
+  "119-HR185": {
+   "fetched": "2026-12-03",
+   "introduced": "2025-01-03",
+   "latest_action": {
+    "date": "2026-12-01",
+    "text": "Received in the Senate."
+   },
+   "policy_area": "Law",
+   "sponsor": "Rep. McGovern, James P. [D-MA-2]",
+   "sponsor_bioguide": "M000312",
+   "title": "Epstein Files Transparency Act II",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+  },
   "119-HR186": {
    "fetched": "2026-11-28",
    "introduced": "2025-01-03",
@@ -2365,6 +2378,19 @@
    "sponsor_bioguide": "M000871",
    "title": "SHARE Act of 2026",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
+  },
+  "119-HR2347": {
+   "fetched": "2026-12-03",
+   "introduced": "2025-03-25",
+   "latest_action": {
+    "date": "2026-12-01",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Environmental Protection",
+   "sponsor": "Rep. Smucker, Lloyd [R-PA-11]",
+   "sponsor_bioguide": "S001199",
+   "title": "Bipartisan American Affordability and Jobs Act of 2026",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
   },
   "119-HR2385": {
    "fetched": "2026-11-27",
@@ -3901,7 +3927,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3838"
   },
   "119-HR3843": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-06-09",
    "latest_action": {
     "date": "2025-06-09",
@@ -4031,7 +4057,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4016"
   },
   "119-HR4032": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-06-17",
    "latest_action": {
     "date": "2025-06-17",
@@ -4070,7 +4096,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4090"
   },
   "119-HR4104": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-06-24",
    "latest_action": {
     "date": "2025-06-24",
@@ -4278,7 +4304,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/43"
   },
   "119-HR4304": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-07-07",
    "latest_action": {
     "date": "2026-02-12",
@@ -4380,6 +4406,19 @@
    "sponsor_bioguide": "F000478",
    "title": "Kayla Hamilton Act",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4371"
+  },
+  "119-HR4382": {
+   "fetched": "2026-12-03",
+   "introduced": "2025-07-14",
+   "latest_action": {
+    "date": "2026-12-02",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Finance and Financial Sector",
+   "sponsor": "Rep. Sherman, Brad [D-CA-32]",
+   "sponsor_bioguide": "S000344",
+   "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
   },
   "119-HR4393": {
    "fetched": "2026-11-27",
@@ -4512,7 +4551,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4553"
   },
   "119-HR4559": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-07-21",
    "latest_action": {
     "date": "2025-07-21",
@@ -5435,7 +5474,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
   },
   "119-HR5629": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-09-30",
    "latest_action": {
     "date": "2025-09-30",
@@ -5526,7 +5565,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/586"
   },
   "119-HR5878": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-10-31",
    "latest_action": {
     "date": "2025-10-31",
@@ -5578,7 +5617,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6019"
   },
   "119-HR6046": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-11-17",
    "latest_action": {
     "date": "2025-12-03",
@@ -5656,7 +5695,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6160"
   },
   "119-HR6213": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2025-11-20",
    "latest_action": {
     "date": "2026-11-20",
@@ -6228,7 +6267,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7008"
   },
   "119-HR7015": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2026-01-12",
    "latest_action": {
     "date": "2026-01-12",
@@ -7944,7 +7983,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9624"
   },
   "119-HR9640": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2026-07-09",
    "latest_action": {
     "date": "2026-11-19",
@@ -8373,7 +8412,7 @@
    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1224"
   },
   "119-HRES1247": {
-   "fetched": "2026-11-26",
+   "fetched": "2026-12-03",
    "introduced": "2026-04-30",
    "latest_action": {
     "date": "2026-11-12",
@@ -8683,6 +8722,32 @@
    "sponsor_bioguide": "M001184",
    "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1655"
+  },
+  "119-HRES1678": {
+   "fetched": "2026-12-03",
+   "introduced": "2026-12-01",
+   "latest_action": {
+    "date": "2026-12-01",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Congress",
+   "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+   "sponsor_bioguide": "L000600",
+   "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1678"
+  },
+  "119-HRES1679": {
+   "fetched": "2026-12-03",
+   "introduced": "2026-12-01",
+   "latest_action": {
+    "date": "2026-12-02",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Congress",
+   "sponsor": "Rep. Houchin, Erin [R-IN-9]",
+   "sponsor_bioguide": "H001093",
+   "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679"
   },
   "119-HRES177": {
    "fetched": "2026-11-28",
@@ -9996,6 +10061,19 @@
    "sponsor_bioguide": "H001079",
    "title": "Save Healthcare Workers Act",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1600"
+  },
+  "119-S162": {
+   "fetched": "2026-12-03",
+   "introduced": "2025-01-21",
+   "latest_action": {
+    "date": "2026-12-02",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "policy_area": "Families",
+   "sponsor": "Sen. Grassley, Chuck [R-IA]",
+   "sponsor_bioguide": "G000386",
+   "title": "Recruiting Families Using Data Act of 2025",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/162"
   },
   "119-S1639": {
    "fetched": "2026-11-27",

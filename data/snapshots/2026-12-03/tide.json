@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-03",
+ "first": false,
+ "more": 0,
+ "roll_calls": 10,
+ "since": "2026-12-02",
+ "stories": [
+  {
+   "date": "2026-12-02T16:08:00-05:00",
+   "dek": "In the House, 20 Democrats voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On Passage.",
+    "Result: Passed, 231 to 187.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "20 members voted against their party on HR 5267",
+   "id": "2026-12-03-01",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Ami Bera (D-CA)",
+    "Janelle S. Bynum (D-OR)",
+    "Ed Case (D-HI)",
+    "Jim Costa (D-CA)",
+    "Henry Cuellar (D-TX)",
+    "Danny K. Davis (D-IL)",
+    "Donald G. Davis (D-NC)",
+    "Vicente Gonzalez (D-TX)",
+    "Josh Gottheimer (D-NJ)",
+    "Adam Gray (D-CA)",
+    "Josh Harder (D-CA)",
+    "Susie Lee (D-NV)",
+    "Jared Moskowitz (D-FL)",
+    "Johnny Olszewski, Jr. (D-MD)",
+    "Jimmy Panetta (D-CA)",
+    "Scott H. Peters (D-CA)",
+    "Bradley Scott Schneider (D-IL)",
+    "Hillary J. Scholten (D-MI)",
+    "Haley M. Stevens (D-MI)",
+    "Marc A. Veasey (D-TX)"
+   ],
+   "members": [
+    "B001287",
+    "B001326",
+    "C001055",
+    "C001059",
+    "C001063",
+    "D000096",
+    "D000230",
+    "G000581",
+    "G000583",
+    "G000605",
+    "H001090",
+    "L000590",
+    "M001217",
+    "O000176",
+    "P000608",
+    "P000613",
+    "S001190",
+    "S001215",
+    "S001221",
+    "V000131"
+   ],
+   "score": 50,
+   "sources": [
+    {
+     "label": "House roll call 337",
+     "url": "https://clerk.house.gov/evs/2026/roll337.xml"
+    },
+    {
+     "label": "HR 5267",
+     "url": "https://www.congress.gov/bill/119/house-bill/5267"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "h-119-2-337"
+  },
+  {
+   "date": "2026-12-02T15:44:00",
+   "dek": "In the Senate, 2 Republicans voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Motion to Proceed.",
+    "Result: Motion to Proceed Agreed to, 51 to 48.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "2 members voted against their party on Motion to Proceed to S.J. Res. 209",
+   "id": "2026-12-03-02",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Bill Cassidy (R-LA)",
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001075",
+    "C001114"
+   ],
+   "score": 22,
+   "sources": [
+    {
+     "label": "Senate roll call 287",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-287"
+  },
+  {
+   "date": "2026-12-02T14:52:00",
+   "dek": "In the Senate, 1 Republican voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Motion to Table.",
+    "Result: Motion to Table Agreed to, 52 to 47.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "1 member voted against their party on Motion to Table Padilla Point of Order Re: S.J. Res. 209",
+   "id": "2026-12-03-03",
+   "kind": "Broke ranks",
+   "member_names": [
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001114"
+   ],
+   "score": 20,
+   "sources": [
+    {
+     "label": "Senate roll call 286",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-286"
+  },
+  {
+   "date": "2026-12-02T11:49:00",
+   "dek": "In the Senate, 3 Democrats voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Nomination.",
+    "Result: Nomination Confirmed, 56 to 43.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "3 members voted against their party on Confirmation: Peter M. Mansfield, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana",
+   "id": "2026-12-03-04",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Richard J. Durbin (D-IL)",
+    "Mazie K. Hirono (D-HI)",
+    "Jeanne Shaheen (D-NH)"
+   ],
+   "members": [
+    "D000563",
+    "H001042",
+    "S001181"
+   ],
+   "score": 16,
+   "sources": [
+    {
+     "label": "Senate roll call 283",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-283"
+  },
+  {
+   "date": null,
+   "dek": "Registered lobbyists and their organizations file twice-yearly reports of contributions to federal officeholders.",
+   "facts": [
+    "Gwen Moore (D-WI): $5,000",
+    "Linda T. Sánchez (D-CA): $5,000",
+    "Frank J. Mrvan (D-IN): $4,000",
+    "Andrew R. Garbarino (R-NY): $2,500",
+    "Marcy Kaptur (D-OH): $2,000",
+    "Claudia Tenney (R-NY): $2,000",
+    "J. Luis Correa (D-CA): $1,000",
+    "Scott Fitzgerald (R-WI): $1,000",
+    "Glenn Grothman (R-WI): $1,000",
+    "John Kennedy (R-LA): $1,000",
+    "18 contributions in newly posted reports."
+   ],
+   "headline": "New lobbyist contribution reports list $26,550 to 14 members",
+   "id": "2026-12-03-05",
+   "kind": "Lobbyist money",
+   "member_names": [],
+   "members": [
+    "M001160",
+    "S001156",
+    "M001214",
+    "G000597",
+    "K000009",
+    "T000478",
+    "C001110",
+    "F000471",
+    "G000576",
+    "K000393"
+   ],
+   "score": 12,
+   "sources": [
+    {
+     "label": "LD-203 reports, lda.gov",
+     "url": "https://lda.gov/system/public/"
+    }
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-02T14:00:00",
+   "dek": "In the Senate, 1 Republican voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Motion to Proceed.",
+    "Result: Motion to Proceed Rejected, 46 to 52.",
+    "Most Democrats voted yes; most Republicans voted no."
+   ],
+   "headline": "1 member voted against their party on Motion to Proceed to S. J. Res. 213",
+   "id": "2026-12-03-06",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Susan M. Collins (R-ME)"
+   ],
+   "members": [
+    "C001035"
+   ],
+   "score": 12,
+   "sources": [
+    {
+     "label": "Senate roll call 285",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-285"
+  },
+  {
+   "date": null,
+   "dek": "Largest increases in total receipts since the previous edition.",
+   "facts": [
+    "Jon Husted (R-OH): +$1.4 million, through 2026-11-23",
+    "Bernard Sanders (I-VT): +$630,754, through 2026-11-23",
+    "Maria Elvira Salazar (R-FL): +$255,899, through 2026-11-23",
+    "Jimmy Panetta (D-CA): +$223,695, through 2026-11-23",
+    "Bennie G. Thompson (D-MS): +$213,115, through 2026-11-23",
+    "Joyce Beatty (D-OH): +$185,217, through 2026-11-23",
+    "Pramila Jayapal (D-WA): +$163,426, through 2026-11-23",
+    "Steve Womack (R-AR): +$155,116, through 2026-11-23"
+   ],
+   "headline": "31 members filed new campaign finance reports",
+   "id": "2026-12-03-07",
+   "kind": "Campaign filings",
+   "member_names": [],
+   "members": [
+    "H001104",
+    "S000033",
+    "S000168",
+    "P000613",
+    "T000193",
+    "B001281",
+    "J000298",
+    "W000809"
+   ],
+   "score": 8,
+   "sources": [
+    {
+     "label": "FEC candidate totals",
+     "url": "https://www.fec.gov/data/"
+    }
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-02T14:53:00-05:00",
+   "dek": "The House margin was 3 votes.",
+   "facts": [
+    "Question: On Ordering the Previous Question.",
+    "Result: Passed, 210 to 207.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "HRES 1679: decided by 3 votes",
+   "id": "2026-12-03-08",
+   "kind": "Close vote",
+   "member_names": [],
+   "members": [],
+   "score": 6,
+   "sources": [
+    {
+     "label": "House roll call 335",
+     "url": "https://clerk.house.gov/evs/2026/roll335.xml"
+    },
+    {
+     "label": "HRES 1679",
+     "url": "https://www.congress.gov/bill/119/house-resolution/1679"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "h-119-2-335"
+  }
+ ]
+}
