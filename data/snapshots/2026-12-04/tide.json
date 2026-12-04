@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-04",
+ "first": false,
+ "more": 0,
+ "roll_calls": 7,
+ "since": "2026-12-03",
+ "stories": [
+  {
+   "date": "2026-12-03T10:11:00-05:00",
+   "dek": "In the House, 27 Democrats voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On Passage.",
+    "Result: Passed, 237 to 180.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "27 members voted against their party on HR 3495",
+   "id": "2026-12-04-01",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Ami Bera (D-CA)",
+    "Salud O. Carbajal (D-CA)",
+    "Ed Case (D-HI)",
+    "Jim Costa (D-CA)",
+    "Henry Cuellar (D-TX)",
+    "Donald G. Davis (D-NC)",
+    "Robert Garcia (D-CA)",
+    "Laura Gillen (D-NY)",
+    "Jared F. Golden (D-ME)",
+    "Adam Gray (D-CA)",
+    "Josh Harder (D-CA)",
+    "Susie Lee (D-NV)",
+    "Zoe Lofgren (D-CA)",
+    "Doris O. Matsui (D-CA)",
+    "Dave Min (D-CA)",
+    "Jared Moskowitz (D-FL)",
+    "Frank J. Mrvan (D-IN)",
+    "Jimmy Panetta (D-CA)",
+    "Hillary J. Scholten (D-MI)",
+    "Brad Sherman (D-CA)",
+    "Darren Soto (D-FL)",
+    "Haley M. Stevens (D-MI)",
+    "Thomas R. Suozzi (D-NY)",
+    "Linda T. Sánchez (D-CA)",
+    "Mike Thompson (D-CA)",
+    "Norma J. Torres (D-CA)",
+    "Marc A. Veasey (D-TX)"
+   ],
+   "members": [
+    "B001287",
+    "C001055",
+    "C001059",
+    "C001063",
+    "C001112",
+    "D000230",
+    "G000592",
+    "G000598",
+    "G000602",
+    "G000605",
+    "H001090",
+    "L000397",
+    "L000590",
+    "M001163",
+    "M001214",
+    "M001217",
+    "M001241",
+    "P000613",
+    "S000344",
+    "S001156",
+    "S001200",
+    "S001201",
+    "S001215",
+    "S001221",
+    "T000460",
+    "T000474",
+    "V000131"
+   ],
+   "score": 64,
+   "sources": [
+    {
+     "label": "House roll call 339",
+     "url": "https://clerk.house.gov/evs/2026/roll339.xml"
+    },
+    {
+     "label": "HR 3495",
+     "url": "https://www.congress.gov/bill/119/house-bill/3495"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "h-119-2-339"
+  },
+  {
+   "date": "2026-12-03T11:40:00",
+   "dek": "In the Senate, 2 Republicans voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Joint Resolution.",
+    "Result: Joint Resolution Passed, 51 to 46.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "2 members voted against their party on H.J. Res. 210",
+   "id": "2026-12-04-02",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Bill Cassidy (R-LA)",
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001075",
+    "C001114"
+   ],
+   "score": 22,
+   "sources": [
+    {
+     "label": "Senate roll call 288",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-288"
+  },
+  {
+   "date": "2026-12-03T13:29:00",
+   "dek": "In the Senate, 2 Republicans voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Motion to Proceed.",
+    "Result: Motion to Proceed Agreed to, 51 to 46.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "2 members voted against their party on Motion to Proceed to S.J. Res. 210",
+   "id": "2026-12-04-03",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Bill Cassidy (R-LA)",
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001075",
+    "C001114"
+   ],
+   "score": 22,
+   "sources": [
+    {
+     "label": "Senate roll call 290",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00290.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-290"
+  },
+  {
+   "date": "2026-12-03T17:19:00",
+   "dek": "In the Senate, 2 Republicans voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Joint Resolution.",
+    "Result: Joint Resolution Passed, 50 to 39.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "2 members voted against their party on H.J. Res. 213",
+   "id": "2026-12-04-04",
+   "kind": "Broke ranks",
+   "member_names": [
+    "Bill Cassidy (R-LA)",
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001075",
+    "C001114"
+   ],
+   "score": 14,
+   "sources": [
+    {
+     "label": "Senate roll call 291",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-291"
+  },
+  {
+   "date": null,
+   "dek": "Registered lobbyists and their organizations file twice-yearly reports of contributions to federal officeholders.",
+   "facts": [
+    "Mike Carey (R-OH): $5,000",
+    "Kevin Hern (R-OK): $5,000",
+    "Ashley Hinson (R-IA): $5,000",
+    "Jason Smith (R-MO): $5,000",
+    "Claudia Tenney (R-NY): $5,000",
+    "Mike Bost (R-IL): $2,500",
+    "Robert P. Bresnahan, Jr. (R-PA): $2,500",
+    "Marie Gluesenkamp Perez (D-WA): $2,500",
+    "Roger Marshall (R-KS): $2,500",
+    "Carol D. Miller (R-WV): $2,500",
+    "13 contributions in newly posted reports."
+   ],
+   "headline": "New lobbyist contribution reports list $40,370 to 12 members",
+   "id": "2026-12-04-05",
+   "kind": "Lobbyist money",
+   "member_names": [],
+   "members": [
+    "C001126",
+    "H001082",
+    "H001091",
+    "S001195",
+    "T000478",
+    "B001295",
+    "B001327",
+    "G000600",
+    "M001198",
+    "M001205"
+   ],
+   "score": 12,
+   "sources": [
+    {
+     "label": "LD-203 reports, lda.gov",
+     "url": "https://lda.gov/system/public/"
+    }
+   ],
+   "status": "draft"
+  },
+  {
+   "date": "2026-12-03T12:43:00",
+   "dek": "In the Senate, 1 Republican voted against most of their own party on a vote that split the parties.",
+   "facts": [
+    "Question: On the Motion to Table.",
+    "Result: Motion to Table Agreed to, 52 to 45.",
+    "Most Democrats voted no; most Republicans voted yes."
+   ],
+   "headline": "1 member voted against their party on Motion to Table the Point of Order re: S.J. Res. 210",
+   "id": "2026-12-04-06",
+   "kind": "Broke ranks",
+   "member_names": [
+    "John R. Curtis (R-UT)"
+   ],
+   "members": [
+    "C001114"
+   ],
+   "score": 12,
+   "sources": [
+    {
+     "label": "Senate roll call 289",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.htm"
+    }
+   ],
+   "status": "draft",
+   "vote_id": "s-119-2-289"
+  },
+  {
+   "date": null,
+   "dek": "Largest increases in total receipts since the previous edition.",
+   "facts": [
+    "Jon Ossoff (D-GA): +$7.9 million, through 2026-11-23",
+    "Alexandria Ocasio-Cortez (D-NY): +$1.6 million, through 2026-11-23",
+    "Doris O. Matsui (D-CA): +$1.6 million, through 2026-11-23",
+    "Marie Gluesenkamp Perez (D-WA): +$1.5 million, through 2026-11-23",
+    "Hakeem S. Jeffries (D-NY): +$1.5 million, through 2026-11-23",
+    "Eugene Simon Vindman (D-VA): +$1.2 million, through 2026-11-23",
+    "Ashley Moody (R-FL): +$1.0 million, through 2026-12-03",
+    "Jared Moskowitz (D-FL): +$855,770, through 2026-11-23"
+   ],
+   "headline": "285 members filed new campaign finance reports",
+   "id": "2026-12-04-07",
+   "kind": "Campaign filings",
+   "member_names": [],
+   "members": [
+    "O000174",
+    "O000172",
+    "M001163",
+    "G000600",
+    "J000294",
+    "V000138",
+    "M001244",
+    "M001217"
+   ],
+   "score": 8,
+   "sources": [
+    {
+     "label": "FEC candidate totals",
+     "url": "https://www.fec.gov/data/"
+    }
+   ],
+   "status": "draft"
+  }
+ ]
+}
