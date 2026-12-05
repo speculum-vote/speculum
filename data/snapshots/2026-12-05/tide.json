@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-05",
+ "first": false,
+ "more": 0,
+ "roll_calls": 0,
+ "since": "2026-12-04",
+ "stories": [
+  {
+   "date": null,
+   "dek": "Registered lobbyists and their organizations file twice-yearly reports of contributions to federal officeholders.",
+   "facts": [
+    "Mike Rounds (R-SD): $500",
+    "Sam T. Liccardo (D-CA): $300",
+    "Josh Riley (D-NY): $100",
+    "Darren Soto (D-FL): $100",
+    "9 contributions in newly posted reports."
+   ],
+   "headline": "New lobbyist contribution reports list $1,000 to 4 members",
+   "id": "2026-12-05-01",
+   "kind": "Lobbyist money",
+   "member_names": [],
+   "members": [
+    "R000605",
+    "L000607",
+    "R000622",
+    "S001200"
+   ],
+   "score": 12,
+   "sources": [
+    {
+     "label": "LD-203 reports, lda.gov",
+     "url": "https://lda.gov/system/public/"
+    }
+   ],
+   "status": "draft"
+  },
+  {
+   "date": null,
+   "dek": "Largest increases in total receipts since the previous edition.",
+   "facts": [
+    "Susan M. Collins (R-ME): +$1.8 million, through 2026-11-23",
+    "Brandon Gill (R-TX): +$1.6 million, through 2026-11-23",
+    "Ilhan Omar (D-MN): +$1.6 million, through 2026-11-23",
+    "Mark R. Warner (D-VA): +$1.1 million, through 2026-11-23",
+    "Pete Ricketts (R-NE): +$1.0 million, through 2026-11-23",
+    "Elijah Crane (R-AZ): +$888,682, through 2026-11-23",
+    "Cory A. Booker (D-NJ): +$861,405, through 2026-11-23",
+    "Roger Marshall (R-KS): +$529,535, through 2026-11-23"
+   ],
+   "headline": "76 members filed new campaign finance reports",
+   "id": "2026-12-05-02",
+   "kind": "Campaign filings",
+   "member_names": [],
+   "members": [
+    "C001035",
+    "G000603",
+    "O000173",
+    "W000805",
+    "R000618",
+    "C001132",
+    "B001288",
+    "M001198"
+   ],
+   "score": 8,
+   "sources": [
+    {
+     "label": "FEC candidate totals",
+     "url": "https://www.fec.gov/data/"
+    }
+   ],
+   "status": "draft"
+  }
+ ]
+}
