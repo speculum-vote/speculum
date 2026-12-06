@@ -124320,20 +124320,20 @@
  },
  "N000015": {
   "candidate_id": "H8MA02041",
-  "cash_on_hand": 1878102.25,
+  "cash_on_hand": 1509500.9,
   "committee_id": "C00226522",
   "committee_name": "RICHARD E NEAL FOR CONGRESS COMMITTEE",
-  "coverage_end": "2026-10-14",
+  "coverage_end": "2026-11-23",
   "cycle": 2026,
   "cycle_label": "2025–2026 cycle",
-  "disbursements": 5095425.77,
-  "large": 698027.0,
-  "last_report": "PRE-GENERAL",
-  "pac": 2091536.0,
+  "disbursements": 5756100.22,
+  "large": 758602.0,
+  "last_report": "POST-GENERAL",
+  "pac": 2253536.0,
   "party": 0.0,
-  "receipts": 3112617.01,
+  "receipts": 3404690.11,
   "self": 0.0,
-  "small": 11280.15,
+  "small": 13015.15,
   "top_committees": [
    {
     "amount": 180569.37,
@@ -124379,6 +124379,118 @@
    },
    {
     "amount": 10000.0,
+    "committee_id": "C00689091",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "The Carlyle Group Inc. PAC (Aka 'Carlyle PAC')"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00042002",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Reynolds American Inc. Political Action Committee; Rai PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00113811",
+    "count": 3,
+    "entity_type": "PAC",
+    "name": "National Electrical Contractors Association Political Action Committee (Necapac)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00144766",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "National Beer Wholesalers Association Political Action Committee"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00486217",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "LPL Financial LLC Political Action Committee (LPL PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00147975",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Kidspac"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00490474",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Insured Retirement Institute Political Action Committee (Iri PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00022343",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "Independent Insurance Agents & Brokers of America, Inc. Political Action Committee (Insurp"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00024869",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "General Electric Company Aerospace Employee Political Action Committee (GE Aerospace PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00559302",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "FS PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00477653",
+    "count": 3,
+    "entity_type": "PAC",
+    "name": "Cox Enterprises PAC (Coxpac) Inc."
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00540518",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "The Capital Group Companies Inc Political Action Committee"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00129932",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Resort Development Association Political Action Committee (Arda-PAC)"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00000422",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American Medical Association Political Action Committee"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00343459",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "American College of Radiology Association PAC"
+   },
+   {
+    "amount": 10000.0,
+    "committee_id": "C00007880",
+    "count": 2,
+    "entity_type": "PAC",
+    "name": "America's Credit Unions PAC"
+   },
+   {
+    "amount": 10000.0,
     "committee_id": "C00284885",
     "count": 2,
     "entity_type": "PAC",
@@ -124389,14 +124501,14 @@
     "committee_id": "C00401299",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Fresenius Medical Care North America Pac"
+    "name": "Fresenius Medical Care North America PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00173153",
     "count": 2,
     "entity_type": "PAC",
-    "name": "American Association Of Nurse Anesthetists Separate Segregated Fund (Crna-Pac)"
+    "name": "American Association of Nurse Anesthetists Separate Segregated Fund (Crna-PAC)"
    },
    {
     "amount": 10000.0,
@@ -124410,21 +124522,21 @@
     "committee_id": "C00255877",
     "count": 2,
     "entity_type": "PAC",
-    "name": "The Options Clearing Corporation Pac"
+    "name": "The Options Clearing Corporation PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00096842",
     "count": 2,
     "entity_type": "PAC",
-    "name": "The American Electric Power Committee For Responsible Government"
+    "name": "The American Electric Power Committee for Responsible Government"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00431361",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Teachers Insurance Annuity Association Of America Pac (Tiaa Pac)"
+    "name": "Teachers Insurance Annuity Association of America PAC (TIAA PAC)"
    },
    {
     "amount": 10000.0,
@@ -124438,35 +124550,28 @@
     "committee_id": "C00430256",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Molina Healthcare, Inc. Pac"
+    "name": "Molina Healthcare, Inc. PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00007922",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Laborers' International Union Of North America (Liuna) Pac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00215046",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Fmr Llc Political Action Committee State Federal (Fidelity Pac)"
+    "name": "Laborers' International Union of North America (Liuna) PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00097568",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Employees Of Rtx Corporation Political Action Committee"
+    "name": "Employees of RTX Corporation Political Action Committee"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00104802",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Delta Air Lines Pac"
+    "name": "Delta Air Lines PAC"
    },
    {
     "amount": 10000.0,
@@ -124487,21 +124592,21 @@
     "committee_id": "C00333104",
     "count": 2,
     "entity_type": "PAC",
-    "name": "The American Society Of Pension Professionals And Actuaries Political Action Committee (Asppa-Napa Pac) A/K/A American Retirement Association Political Action Committee (Ara Pac)"
+    "name": "The American Society of Pension Professionals and Actuaries Political Action Committee (Asppa-Napa PAC) A/K/A American Retirement Association Political Action Committee (Ara PAC)"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00007542",
     "count": 2,
     "entity_type": "PAC",
-    "name": "International Association Of Sheet Metal, Air, Rail And Transportation Workers Political A"
+    "name": "International Association of Sheet Metal, Air, Rail and Transportation Workers Political a"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00010868",
     "count": 2,
     "entity_type": "PAC",
-    "name": "American Council Of Engineering Companies (Acec/Pac)"
+    "name": "American Council of Engineering Companies (Acec/PAC)"
    },
    {
     "amount": 10000.0,
@@ -124515,28 +124620,28 @@
     "committee_id": "C00374066",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Smith & Nephew, Inc. Pac"
+    "name": "Smith & Nephew, Inc. PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00303339",
     "count": 3,
     "entity_type": "PAC",
-    "name": "National Association Of Real Estate Investment Trusts, Inc. Political Action Committee"
+    "name": "National Association of Real Estate Investment Trusts, Inc. Political Action Committee"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00005249",
     "count": 2,
     "entity_type": "PAC",
-    "name": "National Association Of Insurance And Financial Advisors Political Action Comm"
+    "name": "National Association of Insurance and Financial Advisors Political Action Comm"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00104299",
     "count": 3,
     "entity_type": "PAC",
-    "name": "Jpmorgan Chase & Co. Federal Political Action Committee"
+    "name": "JPMorgan Chase & Co. Federal Political Action Committee"
    },
    {
     "amount": 10000.0,
@@ -124550,14 +124655,14 @@
     "committee_id": "C00103903",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Hdr, Inc. Pac"
+    "name": "HDR, Inc. PAC"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00076299",
     "count": 2,
     "entity_type": "PAC",
-    "name": "Cme Group Inc. Pac"
+    "name": "Cme Group Inc. PAC"
    },
    {
     "amount": 10000.0,
@@ -124571,119 +124676,14 @@
     "committee_id": "C00109017",
     "count": 2,
     "entity_type": "PAC",
-    "name": "At&T Inc. Employee Federal Political Action Committee (At&T Employee Federal Pac)"
+    "name": "AT&T Inc. Employee Federal Political Action Committee (AT&T Employee Federal PAC)"
    },
    {
     "amount": 10000.0,
     "committee_id": "C00173393",
     "count": 3,
     "entity_type": "PAC",
-    "name": "The Guardian Life Insurance Company Of America Political Action Committee - Federal (Guard"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00341602",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Southwest Airlines Co. Political Action Committee (Swapac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00428623",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Google Llc Netpac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00077321",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "American Institute Of Certified Public Accountants Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00034157",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Aflac Political Action Committee (Aflac Pac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00150367",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "National Venture Capital Association Venturepac"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00067231",
-    "count": 2,
-    "entity_type": "PAC",
-    "name": "Hca Inc. Good Government Fund"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00369751",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "Dell Technologies, Inc. Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00147066",
-    "count": 3,
-    "entity_type": "PAC",
-    "name": "American Council Of Life Insurers Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00359539",
-    "count": 5,
-    "entity_type": "PAC",
-    "name": "American Academy Of Dermatology Association Political Action Committee (Skinpac)"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00110577",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Lincoln National Corporation Political Action Committee (Aka Lincoln Financial Group Polit"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00128918",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Principal Life Insurance Company Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00227744",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Ernst & Young Political Action Committee"
-   },
-   {
-    "amount": 10000.0,
-    "committee_id": "C00211318",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Deloitte Political Action Committee"
-   },
-   {
-    "amount": 9000.0,
-    "committee_id": "C00388777",
-    "count": 4,
-    "entity_type": "PAC",
-    "name": "Sammons Enterprises Inc. Political Action Committee"
-   },
-   {
-    "amount": 9000.0,
-    "committee_id": "C00096156",
-    "count": 7,
-    "entity_type": "PAC",
-    "name": "Honeywell International Political Action Committee"
+    "name": "The Guardian Life Insurance Company of America Political Action Committee - Federal (Guard"
    }
   ]
  },
